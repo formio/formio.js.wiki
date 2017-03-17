@@ -10,7 +10,7 @@ This library includes 2 major components.
     });
     ```
 
-  - Core Renderer - This is the core form rendering library which renders a Form.io JSON form schema within your page.
+  - [Core Renderer](https://github.com/formio/formio.js/wiki/Form-Renderer) - This is the core form rendering library which renders a Form.io JSON form schema within your page.
 
     ```js
     import { FormioFrom } from 'formiojs/formio.form';
