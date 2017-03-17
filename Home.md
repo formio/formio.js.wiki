@@ -1,4 +1,4 @@
-This library includes 3 major components.
+This library includes 2 major components.
 
  - Form.io API Interface - This component allows you to easily communicate to the Form.io API's from within your JavaScript application, like so.
 
