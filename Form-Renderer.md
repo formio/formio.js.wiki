@@ -53,7 +53,7 @@ You can also use this renderer with Forms generated using Form.io using the ```s
     <script type='text/javascript'>
       window.onload = function() {
         var form = new FormioForm(document.getElementById('formio'));
-        form.src 'https://examples.form.io/example';
+        form.src = 'https://examples.form.io/example';
     </script>
   </head>
   <body>
