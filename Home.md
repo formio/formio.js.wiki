@@ -18,7 +18,7 @@ This library includes 2 major components.
     form.src = 'https://examples.form.io/example';
     ```
 
-  - [Form Utilities]() - This is a Utility javascript library that offers some common utilities within your application.
+  - [Form Utilities](https://github.com/formio/formio.js/wiki/Form-Utililities) - This is a Utility javascript library that offers some common utilities within your application.
 
     ```js
     import Formio from 'formiojs';
