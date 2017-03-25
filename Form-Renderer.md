@@ -77,3 +77,19 @@ var form = new Formio([element], [options]);
 | Property | Description | Example |
 |----------|-------------|---------|
 | element | The HTML DOM element you would like to render the form within. | document.getElementById('formio') |
+| options | The options to alter behavior of the rendering. | See below |
+
+### Options
+The following options are available and can be provided to the renderer as follows.
+
+```
+var form = new Formio(document.getElementById('formio'), {
+  readOnly: true
+});
+```
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| readOnly | If the form should render as disabled (read only) | false |
+| noAlerts | If the form should not render the alerts dialog on top of the form. Pass "true" to disable. | false |
+| i18n | An instance the translation you would like to provide to the renderer. | See [this file](https://github.com/formio/formio.js/blob/master/src/locals/en.js) for an example. |
