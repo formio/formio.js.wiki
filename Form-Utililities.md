@@ -1,3 +1,18 @@
+## Usage
+Here is how to use this library within your application
+
+```js
+import Formio from 'formiojs';
+import FormioUtils from 'formiojs/utils';
+
+let formio = new Formio('https://examples.form.io/example');
+formio.loadForm().then((form) => {
+  FormioUtils.eachComponent(form.components, (component) => {
+    console.log(component);
+  });
+});
+```
+
 ## Functions
 
 ### eachComponent(components, fn, includeAll, path)
