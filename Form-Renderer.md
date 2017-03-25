@@ -96,6 +96,37 @@ var form = new Formio(document.getElementById('formio'), {
 | template | Provides a way to hook into the generation of the rendering of each element. | See [templating section]() |
 | inputsOnly | If you wish to only show the inputs only and no labels, etc. | false |
 
+## Rendering a Form
+These are two ways to render a form. By either providing the JSON schema to the form, or by providing the Form.io Embed URL to the object. Both of these work as follows.
+
+```js
+var form = new FormioForm(document.getElementById('formio'));
+form.form = {
+          components: [
+            {
+              type: 'textfield',
+              key: 'firstName',
+              label: 'First Name',
+              placeholder: 'Enter your first name.',
+              input: true
+            },
+            {
+              type: 'textfield',
+              key: 'lastName',
+              label: 'Last Name',
+              placeholder: 'Enter your last name',
+              input: true
+            },
+            {
+              type: 'button',
+              action: 'submit',
+              label: 'Submit',
+              theme: 'primary'
+            }
+          ]
+        };
+```
+
 ## Instance Methods
 Once a form is created, it will create an instance of the ```FormioForm``` class. The following methods can then be used on that form.
 
