@@ -37,13 +37,7 @@ This library includes a robust, plain JavaScript, form rendering engine that is 
     </script>
   </head>
   <body>
-    <div class='container'>
-      <div class='row'>
-        <div class='col col-sm-12'>
-          <div id='formio'></div>
-        </div>
-      </div>
-    </div>
+    <div id='formio'></div>
   </body>
 </html>
 ```
