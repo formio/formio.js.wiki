@@ -99,6 +99,7 @@ var form = new Formio(document.getElementById('formio'), {
 ## Rendering a Form
 These are two ways to render a form. By either providing the JSON schema to the form, or by providing the Form.io Embed URL to the object. Both of these work as follows.
 
+### Render a JSON schema form
 ```js
 var form = new FormioForm(document.getElementById('formio'));
 form.form = {
@@ -125,6 +126,12 @@ form.form = {
     }
   ]
 };
+```
+
+### Render a Form URL from [Form.io](https://form.io)
+```js
+var form = new FormioForm(document.getElementById('formio'));
+form.src = 'https://examples.form.io/example';
 ```
 
 ## Instance Methods
