@@ -193,3 +193,15 @@ form.on('error', (errors) => {
   console.log('We have errors!');
 })
 ```
+
+The following events are available.
+
+| Event | Description | Value |
+|-------|-------------|-------|
+| submit | The form was just submitted. If ```src``` is provided, then this will contain the saved submission, if ```form``` is provided, then this will just be the JSON submission object. | The value of the submission |
+| error | An error event that occured. | An array of errors triggered in the form. |
+| submitDone | Only triggered if it was a saved submission. | The value of the submission saved. |
+| change | Triggered for every change that is made within the form. | The component and value of what was changed. |
+| render | Triggered after the form is done rendering. | The form is rendered and ready to go. |
+| prevPage | Triggered in the wizard when a previous page is navigated | The page information. |
+| nextPage | Triggered in the wizard when the next page is navigated | The page information |
