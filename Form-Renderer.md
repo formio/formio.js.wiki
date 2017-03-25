@@ -93,3 +93,4 @@ var form = new Formio(document.getElementById('formio'), {
 | readOnly | If the form should render as disabled (read only) | false |
 | noAlerts | If the form should not render the alerts dialog on top of the form. Pass "true" to disable. | false |
 | i18n | An instance the translation you would like to provide to the renderer. | See [this file](https://github.com/formio/formio.js/blob/master/src/locals/en.js) for an example. |
+| template | Provides a way to hook into the generation of the rendering of each element. | See [templating section]() |
