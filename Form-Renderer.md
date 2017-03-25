@@ -66,3 +66,14 @@ You can also use this renderer with Forms generated using Form.io using the ```s
 This will render the following form within your application.
 
 ![Alt text](https://monosnap.com/file/iOZ1yB0wPntJLWQwyhdt7ucToLHEfF.png)
+
+## Using the Form Renderer
+The form renderer is utilized by creating an instance of the ```FormioForm``` class. This class has the following signature.
+
+```js
+var form = new Formio([element], [options]);
+```
+
+| Property | Description | Example |
+|----------|-------------|---------|
+| element | The HTML DOM element you would like to render the form within. | document.getElementById('formio') |
