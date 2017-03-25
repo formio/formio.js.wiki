@@ -20,14 +20,14 @@ This library includes 2 major components.
 
   - [Form Utilities]() - This is a Utility javascript library that offers some common utilities within your application.
 
-```js
-import Formio from 'formiojs';
-import FormioUtils from 'formiojs/utils';
+    ```js
+    import Formio from 'formiojs';
+    import FormioUtils from 'formiojs/utils';
 
-let form = new Formio('https://examples.form.io/example');
-form.loadForm().then((form) => {
-  FormioUtils.eachComponent(form.components, (component) => {
-    console.log(component);
-  });
-});
-```
+    let form = new Formio('https://examples.form.io/example');
+    form.loadForm().then((form) => {
+      FormioUtils.eachComponent(form.components, (component) => {
+        console.log(component);
+      });
+    });
+    ```
