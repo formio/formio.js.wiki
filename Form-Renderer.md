@@ -67,6 +67,37 @@ This will render the following form within your application.
 
 ![Alt text](https://monosnap.com/file/iOZ1yB0wPntJLWQwyhdt7ucToLHEfF.png)
 
+## Wizard Rendering
+This library can also be used to render a form wizard within your application using the Wizard library.
+
+```html
+<html>
+  <head>
+    <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css'>
+    <link rel='stylesheet' href='https://unpkg.com/formiojs@2.3.4/dist/formio.wizard.min.css'>
+    <script src='https://unpkg.com/formiojs@2.3.4/dist/formio.form.min.js'></script>
+    <script type='text/javascript'>
+      window.onload = function() {
+        var form = new FormioWizard(document.getElementById('formio'));
+        form.src = 'https://examples.form.io/wizard';
+      };
+    </script>
+  </head>
+  <body>
+    <div id='formio'></div>
+  </body>
+</html>
+```
+
+## Form Embedding
+You can also use this library as a JavaScript embedding of the form using a single line of code. For example, to embed the https://examples.form.io/example form within your application you can simply use the following embed code.
+
+```html
+<script src="https://unpkg.com/formiojs@latest/dist/formio.embed.min.js?src=https://examples.form.io/example"></script>
+```
+
+For an example of how this looks and works, check out the following [Form.io Form Embedding CodePen](http://codepen.io/travist/pen/ggQOBa)
+
 ## Using the Form Renderer
 The form renderer is utilized by creating an instance of the ```FormioForm``` class. This class has the following signature.
 
