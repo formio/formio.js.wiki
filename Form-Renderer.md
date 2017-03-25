@@ -95,3 +95,15 @@ var form = new Formio(document.getElementById('formio'), {
 | i18n | An instance the translation you would like to provide to the renderer. | See [this file](https://github.com/formio/formio.js/blob/master/src/locals/en.js) for an example. |
 | template | Provides a way to hook into the generation of the rendering of each element. | See [templating section]() |
 | inputsOnly | If you wish to only show the inputs only and no labels, etc. | false |
+
+## Instance Methods
+Once a form is created, it will create an instance of the ```FormioForm``` class. The following methods can then be used on that form.
+
+| Method | Description | Example |
+|--------|-------------|---------|
+| setForm | Sets the form JSON | form.setForm({components:[....]}) |
+| reset | Resets the submission object resetting all the fields to their defaults or empty. | form.reset() |
+| render | Renders, or re-renders, the form | form.render() |
+| setAlert | Adds a new alert to the form. Set to false to clear | form.setAlert('danger', 'This is an alert!') |
+| showErrors | Shows all the errors of the form in the alert box. | form.showErrors() |
+| submit | Submits the form. | form.submit() |
