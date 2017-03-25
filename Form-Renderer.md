@@ -1,4 +1,4 @@
-This library includes a robust, plain JavaScript, form rendering engine that is capable of dynamically generating Webforms using a JSON schema. An example of this, is as follows.
+This library includes a robust, plain JavaScript, form rendering engine that is capable of dynamically generating Webforms using a JSON schema. A very simple example of this, is as follows.
 
 ```html
 <html>
@@ -24,67 +24,6 @@ This library includes a robust, plain JavaScript, form rendering engine that is 
               label: 'Last Name',
               placeholder: 'Enter your last name',
               input: true
-            },
-            {
-              type: 'select',
-              key: 'select',
-              label: 'Favorite Color',
-              placeholder: 'Select your favorite color',
-              template: '<span>{{ item.label }}</span>',
-              multiple: true,
-              dataSrc: 'values',
-              input: true,
-              valueProperty: '',
-              defaultValue: '',
-              filter: '',
-              refreshOn: '',
-              data: {
-                custom: '',
-                resource: '',
-                url: '',
-                json: '',
-                values: [
-                  {
-                    label: 'Red',
-                    value: 'red'
-                  },
-                  {
-                    label: 'Blue',
-                    value: 'blue'
-                  },
-                  {
-                    label: 'Green',
-                    value: 'green'
-                  },
-                  {
-                    label: 'Yellow',
-                    value: 'yellow'
-                  },
-                  {
-                    label: 'Purple',
-                    value: 'purple'
-                  },
-                  {
-                    label: 'Orange',
-                    value: 'orange'
-                  },
-                  {
-                    label: 'Black',
-                    value: 'black'
-                  }
-                ]
-              }
-            },
-            {
-              type: 'address',
-              key: 'address',
-              label: 'Address',
-              placeholder: 'Enter your address',
-              input: true,
-              map: {
-                  region: '',
-                  key: ''
-              }
             },
             {
               type: 'day',
