@@ -134,6 +134,37 @@ var form = new FormioForm(document.getElementById('formio'));
 form.src = 'https://examples.form.io/example';
 ```
 
+## Setting the Submission
+Once you have the form rendered, the next thing you can do is set the submission of the form. This can be done with the ```submission``` property of the form renderer like so.
+
+```js
+var form = new FormioForm(document.getElementById('formio'));
+form.src = 'https://examples.form.io/example';
+form.submission = {
+  data: {
+    firstName: 'Joe',
+    lastName: 'Smith',
+    email: 'joe@example.com'
+  }
+};
+```
+
+You can also make this a "read-only" submission view by setting the ```readOnly``` property on the form renderer.
+
+```js
+var form = new FormioForm(document.getElementById('formio'), {
+  readOnly: true
+});
+form.src = 'https://examples.form.io/example';
+form.submission = {
+  data: {
+    firstName: 'Joe',
+    lastName: 'Smith',
+    email: 'joe@example.com'
+  }
+};
+```
+
 ## Instance Methods
 Once a form is created, it will create an instance of the ```FormioForm``` class. The following methods can then be used on that form.
 
