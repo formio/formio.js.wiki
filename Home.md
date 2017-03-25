@@ -1,4 +1,11 @@
-This library includes 2 major components.
+## Installing the library.
+To install this library within your application, you can use the following.
+
+```
+npm install --save formiojs
+```
+
+You can then include The following major components within your application.
 
  - [JavaScript API](https://github.com/formio/formio.js/wiki/JavaScript-API) - This component allows you to easily communicate to the Form.io API's from within your JavaScript application, like so.
 
@@ -17,6 +24,20 @@ This library includes 2 major components.
     let form = new FormioForm(document.getElementById('formelement'));
     form.src = 'https://examples.form.io/example';
     ```
+
+  - [Form Wizard](https://github.com/formio/formio.js/wiki/Form-Renderer#wizard-rendering) - This allows you to render a wizard within your application.
+    ```js
+    import FormioWizard from 'formiojs/wizard';
+    let form = new FormioWizard(document.getElementById('formelement'));
+    form.src = 'https://examples.form.io/wizard';
+    ```
+
+  - [Form Embedding](https://github.com/formio/formio.js/wiki/Form-Renderer#form-embedding) - Allows you to embed a form within your application by including a single script tag as follows.
+
+    ```html
+    <script src="https://unpkg.com/formiojs@latest/dist/formio.embed.min.js?src=https://examples.form.io/example"></script>
+    ```
+
 
   - [Form Utilities](https://github.com/formio/formio.js/wiki/Form-Utililities) - This is a Utility javascript library that offers some common utilities within your application.
 
