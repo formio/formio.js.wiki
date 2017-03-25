@@ -26,30 +26,6 @@ This library includes a robust, plain JavaScript, form rendering engine that is 
               input: true
             },
             {
-              type: 'day',
-              key: 'birthdate',
-              label: 'Birthdate',
-              input: true,
-              dayFirst: false,
-              fields: {
-                year: {
-                  required: false,
-                  placeholder: '',
-                  type: 'text'
-                },
-                month: {
-                  required: false,
-                  placeholder: '',
-                  type: 'select'
-                },
-                day: {
-                  required: false,
-                  placeholder: '',
-                  type: 'text'
-                }
-              },
-            },
-            {
               type: 'button',
               action: 'submit',
               label: 'Submit',
