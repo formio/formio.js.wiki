@@ -18,7 +18,7 @@
     * [Email](https://github.com/formio/formio.js/wiki/Email-Component)
     * [FieldSet](https://github.com/formio/formio.js/wiki/FieldSet-Component)
     * [File](https://github.com/formio/formio.js/wiki/File-Component)
-    * [Form](https://github.com/formio/formio.js/wiki/Form-Component-Component)
+    * [Form](https://github.com/formio/formio.js/wiki/Form-Component)
     * [Hidden](https://github.com/formio/formio.js/wiki/Hidden-Component)
     * [HTML Element](https://github.com/formio/formio.js/wiki/HTML-Element-Component)
     * [Number](https://github.com/formio/formio.js/wiki/Number-Component)
