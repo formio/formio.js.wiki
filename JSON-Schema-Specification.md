@@ -28,6 +28,7 @@ There are many more properties that can be defined, which are defined as follows
 | modified | The modified date where this form schema was modified | ISO-8601 Date String | `2017-06-29T19:24:08.891Z` |
 | created | The created date when this form was created | ISO-8601 Date String | `2017-06-29T19:24:08.891Z` |
 | action | A custom URL to send the `POST` and `PUT` submission data to. | URL `string` | `https://yourdomain.com/submission/api` |
+| tags | An array of free-form tags that are assigned to this form. This is useful for categorization of the forms. | Array of any `string` | `["standard", "user"]` |
 | machineName | A project unique identifier for this form, which allows for seamless migration into other projects and deployments into other environments. | `string` in the format `[project id]:[form name]` | `jawjclewrjglla:benefitsEnrollment` |
 | project | For forms hosted on https://form.io, this is the Project ID which contains this form. | Project ID | `59514e10ef644f006d512db9` |
 | owner | The user who was authenticated (using the `x-jwt-token` header), that created this form. | Submission ID of the authenticated user | `59514e10ef644f006d512db9` |
