@@ -28,3 +28,4 @@ There are many more properties that can be defined, which are defined as follows
 | modified | The modified date where this form schema was modified | ISO-8601 Date String | `2017-06-29T19:24:08.891Z` |
 | created | The created date when this form was created | ISO-8601 Date String | `2017-06-29T19:24:08.891Z` |
 | action | A custom URL to send the `POST` and `PUT` submission data to. | URL `string` | `https://yourdomain.com/submission/api` |
+| machineName | A project unique identifier for this form, which allows for seamless migration into other projects and deployments into other environments. | `string` in the format `[project id]:[form name]` | `jawjclewrjglla:benefitsEnrollment` |
