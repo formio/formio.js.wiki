@@ -16,4 +16,8 @@ Every form defined within Form.io starts with the Form Definition. This describe
 
 There are many more properties that can be defined, which are defined as follows.
 
-
+| Property | Description | Example |
+|----------|-------------|---------|
+| title | The title of the form. | "Registration" |
+| name | The API name of the form. Must be a camel-cased identifier used as a human readable identifier. | "registration" |
+| path | The URL path of the form. This is relative to the base URL of the Project API, and it can contain nested paths such as "user/login". | For the following form @ https://examples.form.io/user/login, the base URL of this project is "https://examples.form.io" and the ***path*** is ```user/login``` |
