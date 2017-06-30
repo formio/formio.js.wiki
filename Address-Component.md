@@ -13,3 +13,7 @@ The JSON Schema definition for this component is defined as follows.
 | tableView | Determines if this field will show in the data tables output. | `true` or `false` | no | `true` |
 | multiple | If this field should collect multiple values, creating an array of values. | `true` or `false` | no | `false` |
 | protected | If the value of this field should be shown to the end user via API once it is saved. | `true` or `false` | no | `false` |
+| clearOnHide | If the value of this field should be cleared when it is conditionally hidden. | `true` or `false` | no | `true` |
+| unique | Validates if this field should be unique amongst other submissions in the same form. | `true` or `false` | no | `false` |
+| persistent | Determines if the value of this field should be saved as persistent. | `true` or `false` | no | `true` |
+| hidden | Determines if this field should be hidden from view by default. This can be overridden with the conditionals. | `true` or `false` | no | `false` |
