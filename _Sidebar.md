@@ -3,7 +3,7 @@
 #### [Form Utilities](https://github.com/formio/formio.js/wiki/Form-Utilities)
 #### [JavaScript API](https://github.com/formio/formio.js/wiki/JavaScript-API)
 #### [Form JSON Specification](https://github.com/formio/formio.js/wiki/Form-JSON-Schema)
-  * [Components JSON Schema](https://github.com/formio/formio.js/wiki/Components-JSON-Schema)
+  * [Form Components](https://github.com/formio/formio.js/wiki/Components-JSON-Schema)
     * [Address](https://github.com/formio/formio.js/wiki/Address-Component)
     * [Button](https://github.com/formio/formio.js/wiki/Button-Component)
     * [Checkbox](https://github.com/formio/formio.js/wiki/Checkbox-Component)
