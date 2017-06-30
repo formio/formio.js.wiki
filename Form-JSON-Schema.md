@@ -32,5 +32,5 @@ There are many more properties that can be defined, which are defined as follows
 | machineName | A project unique identifier for this form, which allows for seamless migration into other projects and deployments into other environments. | `string` in the format `[project id]:[form name]` | `jawjclewrjglla:benefitsEnrollment` |
 | project | For forms hosted on https://form.io, this is the Project ID which contains this form. | Project ID | `59514e10ef644f006d512db9` |
 | owner | The user who was authenticated (using the `x-jwt-token` header), that created this form. | Submission ID of the authenticated user | `59514e10ef644f006d512db9` |
-| access | An array of role-permission mappings that assign roles to certain permissions to **form** schema. | Array of Role-Permission Schema | See Role-Permission Schema |
-| submissionAccess | An array of role-permission mappings that assign roles to certain permissions to **submissions** of this form. | Array of Role-Permission Schema | See Role-Permission Schema |
+| access | An array of role-permission mappings that assign roles to certain permissions to **form** schema. | Array of Role-Permission Schema | See [Role-Permission Schema](https://github.com/formio/formio.js/wiki/Role-Permission-Schema) |
+| submissionAccess | An array of role-permission mappings that assign roles to certain permissions to **submissions** of this form. | Array of Role-Permission Schema | See [Role-Permission Schema](https://github.com/formio/formio.js/wiki/Role-Permission-Schema) |
