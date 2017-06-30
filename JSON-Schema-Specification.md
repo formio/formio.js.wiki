@@ -23,17 +23,4 @@ There are many more properties that can be defined, which are defined as follows
 | path | The URL path of the form. This is relative to the base URL of the Project API, and it can contain nested paths such as "user/login". | any `string` | For the following form @ https://examples.form.io/user/login, the base URL of this project is "https://examples.form.io" and the **path** is ```user/login``` |
 | type | This is the type of form that is defined. Currently, there are just two types, ```resource``` and ```form```. Resources are special kinds of forms that serve as data structures that can be pulled into other forms through the resource component | `form` or `resource` | `form` |
 | display | The display configuration for this form, where each display interprets the JSON schema differently. For example, the `wizard` display turns any root `Panel` component into a separate page within a wizard workflow. | `form`, `wizard`, `pdf` | `form` |
-| components | An array of form components where each component is defined through a separate Schema definition described in the Components Schema section. | Array of JSON components | <pre>[
-  {
-    "type": "textfield",
-    "label": "First Name",
-    "key": "firstName",
-    "input": true
-  },
-  {
-    "type": "textfield",
-    "label": "Last Name",
-    "key": "lastName",
-    "input": true
-  }
-]</pre> |
+| components | An array of form components where each component is defined through a separate Schema definition described in the Components Schema section. | Array of JSON components | See Components JSON section |
