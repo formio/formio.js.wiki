@@ -12,3 +12,4 @@ This component uses the core properties defined within the [Common Parameters](h
 | leftIcon | The icon to place to the left of the button. This should be a [FontAwesome](http://fontawesome.io) font | false | Example: fa-plus | |
 | rightIcon | The icon to place to the left of the button. This should be a [FontAwesome](http://fontawesome.io) font | false | Example: fa-plus | |
 | block | Determines if the button should be full width of the bounding container. | ```false``` | ```false``` | ```false``` |
+| action | The action to execute when the button is pressed | One of the following. <ul><li><strong>submit</strong> - This button should trigger a form submission.</li><li><strong>reset</strong> - This button should clear all form data.</li><li><strong>event</strong> - A custom event that can be fired and handled with a custom controller.</li><li><strong>oauth</strong> - Trigger an OAuth login.</li></ul> | ```true``` | ```submit``` |
