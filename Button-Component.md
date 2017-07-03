@@ -8,3 +8,6 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| size | The button size, as defined through the [Bootstrap Documentation](http://getbootstrap.com/css/#buttons-sizes) | One of the following (**xs**, **sm**, **md**, **lg**, **xl**) | false | ```md``` |
+| leftIcon | The icon to place to the left of the button. This should be a [FontAwesome](http://fontawesome.io) font | false | '' |
+| rightIcon | The icon to place to the left of the button. This should be a [FontAwesome](http://fontawesome.io) font | false | '' |
