@@ -8,3 +8,24 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| columns | The columns configuration and components. | This is an array of Column Configurations defined below. | ```true``` | see below |
+
+### Column Configuration
+The columns definition is defined as an array of column configurations. For example, lets say you have 3 different columns, your schema may look like the following.
+
+```json
+{
+  "type": "columns",
+  "components": [
+    {
+      ... COLUMN CONFIGURATION ...
+    },
+    {
+      ... COLUMN CONFIGURATION ...
+    },
+    {
+      ... COLUMN CONFIGURATION ...
+    }
+  ]
+}
+```
