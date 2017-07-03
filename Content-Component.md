@@ -8,3 +8,4 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| html | The HTML contents of this component | Any HTML ```string``` | ```true``` | |
