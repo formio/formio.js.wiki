@@ -8,3 +8,4 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| tree | Determines if the Validation should be performed within this component | ```true``` | ```false``` | ```true``` |
