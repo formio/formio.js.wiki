@@ -18,7 +18,8 @@ Every component that can be rendered within a form also adheres to a JSON schema
 | unique | Validates if this field should be unique amongst other submissions in the same form. | `true` or `false` | no | `false` |
 | persistent | Determines if the value of this field should be saved as persistent. | `true` or `false` | no | `true` |
 | hidden | Determines if this field should be hidden from view by default. This can be overridden with the conditionals. | `true` or `false` | no | `false` |
-| validate | Determines validation criteria for this component | Object with the following properties. <ul><li><strong>required</strong> - If the field is required</li></ul> | no | `{required: false}` |
+| validate | Determines validation criteria for this component | Object with the following properties. <ul><li><strong>required</strong> - If the field is required</li><li><strong>minLength</strong> - For text input, this checks the minimum length of text for valid input</li><li><strong>maxLength</strong> - For text inputs, this checks the maximum length of text for valid input</li><li><strong>pattern</strong> - For text input, this checks the text agains a Regular expression pattern.</li></ul> | no | `{required: false}` |
+| conditional | Determines when this component should be added to the form for both processing and input. | Object with the following properties. <ul><li><strong>show</strong> - If the field should show if the condition is true</li><li><strong>when</strong> - The field API key that it should compare its value against to determine if the condition is triggered.</li><li><strong>eq</strong> - The value that should be checked against the comparison component</li><li><strong>json</strong> - The [JSON Logic](http://jsonlogic.com/) to determine if this component is conditionally available.</li></ul> | no | |
 
 Below is a list of all Form Components and the JSON schema specification for each component. The following components are allowed.
 
