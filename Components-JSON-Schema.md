@@ -11,6 +11,9 @@ Every component that can be rendered within a form also adheres to a JSON schema
 | tableView | Determines if this field will show in the data tables output. | `true` or `false` | no | `true` |
 | multiple | If this field should collect multiple values, creating an array of values. | `true` or `false` | no | `false` |
 | protected | If the value of this field should be shown to the end user via API once it is saved. | `true` or `false` | no | `false` |
+| prefix | The prefix text to put in front of the input | Any ```string``` | no | |
+| suffix | The suffix text to put after the input | Any ```string``` | no | |
+| defaultValue | The default value to provide to this component. | Depends based on the component | no | |
 | clearOnHide | If the value of this field should be cleared when it is conditionally hidden. | `true` or `false` | no | `true` |
 | unique | Validates if this field should be unique amongst other submissions in the same form. | `true` or `false` | no | `false` |
 | persistent | Determines if the value of this field should be saved as persistent. | `true` or `false` | no | `true` |
