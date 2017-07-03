@@ -26,7 +26,7 @@ Below is a list of all Form Components and the JSON schema specification for eac
 * [Container](https://github.com/formio/formio.js/wiki/Container-Component)
 * [Content](https://github.com/formio/formio.js/wiki/Content-Component)
 * [Currency](https://github.com/formio/formio.js/wiki/Currency-Component)
-* [Custom](https://github.com/formio/formio.js/wiki/Custom-Component-Component)
+* [Custom](https://github.com/formio/formio.js/wiki/Custom-Component)
 * [DataGrid](https://github.com/formio/formio.js/wiki/DataGrid-Component)
 * [DateTime](https://github.com/formio/formio.js/wiki/DateTime-Component)
 * [Day](https://github.com/formio/formio.js/wiki/Day-Component)
