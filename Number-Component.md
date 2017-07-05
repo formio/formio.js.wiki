@@ -8,3 +8,7 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| validate.min | The minimum value this number could be | Any number | ```false``` | |
+| validate.max | The maximum value this number could be | Any number | ```false``` | |
+| validate.step | The granularity of this number input | Any number | ```false``` | ```any``` |
+| validate.integer | If this number should be an integer | boolean | ```false``` | |
