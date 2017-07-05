@@ -8,4 +8,4 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
-| kickbox | If the Kickbox validation should be enabled for this email input | boolean | ```false``` | ```false``` |
+| kickbox.enabled | If the Kickbox validation should be enabled for this email input | boolean | ```false``` | ```false``` |
