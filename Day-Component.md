@@ -11,3 +11,10 @@ This component uses the core properties defined within the [Common Parameters](h
 | fields.day.type | The type of input for the day field | ```text``` | ```true``` | ```text``` |
 | fields.day.placeholder | The placeholder to put in the day field text box. | Any ```string``` | ```false``` | |
 | fields.day.required | If this day input should be required for input. | boolean | ```false``` | ```false``` |
+| fields.month.type | The type of input for the month field | ```text``` | ```true``` | ```text``` |
+| fields.month.placeholder | The placeholder to put in the month field text box. | Any ```string``` | ```false``` | |
+| fields.month.required | If this month input should be required for input. | boolean | ```false``` | ```false``` |
+| fields.year.type | The type of input for the year field | ```text``` | ```true``` | ```text``` |
+| fields.year.placeholder | The placeholder to put in the year field text box. | Any ```string``` | ```false``` | |
+| fields.year.required | If this year input should be required for input. | boolean | ```false``` | ```false``` |
+| dayFirst | If the day input should be the first input item | boolean | ```false``` | ```false``` |
