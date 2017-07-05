@@ -8,3 +8,5 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| legend | The text to place within the legend of this fieldset. | Any ```string``` | ```false``` | |
+| components | An array of components that are added within this fieldset. | Array of Components | ```true``` | [] |
