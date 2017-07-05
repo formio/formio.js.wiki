@@ -8,3 +8,4 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| format | The time format for display of the captured time. | Any valid time format string | ```true``` | ```HH:mm``` |
