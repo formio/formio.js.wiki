@@ -17,6 +17,7 @@ This component uses the core properties defined within the [Common Parameters](h
 | timePicker | The time picker configurations. See below. | TimePicker Configuration (see below) | ```true``` | see below |
 
 ### DatePicker Configuration
+
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
 | showWeeks | If the date picker should show the weeks interface | boolean | ```false``` | ```true``` |
@@ -27,3 +28,14 @@ This component uses the core properties defined within the [Common Parameters](h
 | yearColumns | The amount of columns that are shown within the year interface | integer | ```false``` | 5 |
 | minDate | The minimum date that can be set within the date picker. | Any DateTime | ```false``` | ```null``` |
 | maxDate | The maximum date that can be set within the date picker. | Any DateTime | ```false``` | ```null``` |
+
+### TimePicker Configuration
+
+| Property | Description | Value | Required | Default |
+|----------|-------------|-------|----------|---------|
+| hourStep | The amount of hours to step when the up or down button is pressed. | integer | ```true``` | 1 |
+| minuteStep | The amount of minutes to step when the up or down button is pressed. | integer | ```true``` | 1 |
+| showMeridian | To show the ```am``` or ```pm``` for the time. | boolean | ```false``` | ```true``` |
+| readonlyInput | If the time input should be readonly | boolean | ```false``` | ```false``` |
+| mousewheel | To allow the mousewheel when changing the time. | boolean | ```false``` | ```true``` |
+| arrowkeys | To allow the arrow keys when changing the time. | boolean | ```false``` | ```true``` |
