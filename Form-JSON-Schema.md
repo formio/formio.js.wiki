@@ -34,3 +34,11 @@ There are many more properties that can be defined, which are defined as follows
 | owner | The user who was authenticated (using the `x-jwt-token` header), that created this form. | Submission ID of the authenticated user | `59514e10ef644f006d512db9` |
 | access | An array of role-permission mappings that assign roles to certain permissions to **form** schema. | Array of Role-Permission Schema | See [Role-Permission Schema](https://github.com/formio/formio.js/wiki/Role-Permission-Schema) |
 | submissionAccess | An array of role-permission mappings that assign roles to certain permissions to **submissions** of this form. | Array of Role-Permission Schema | See [Role-Permission Schema](https://github.com/formio/formio.js/wiki/Role-Permission-Schema) |
+
+### Role-Permission Schema
+The schema that determines who has access to certain actions within the Form.io platform uses the Role-Permission schema as defined as follows.
+
+| Property | Description | Value |
+|----------|-------------|--------|
+| type | The type of permission the roles have been assigned. | ```create_own```, ```create_all``, ```read_own```, ```read_all```, ```edit_own```, ```edit_all```, ```delete_own```, ```delete_all``` |
+| roles | An array of Role IDs that are assigned to this role-permission type. | An array of Role ID's |
