@@ -8,3 +8,4 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| inputMask | The input mask for this phone number input. | A valid input mask | ```true``` | (999) 999-9999 |
