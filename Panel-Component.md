@@ -8,3 +8,6 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| title | The title of the panel | Any ```string``` | ```false``` | |
+| theme | Any valid [Bootstrap Panel Theme](http://getbootstrap.com/components/#panels-alternatives) | One of ```default```, ```primary```, ```success```, ```info```, ```warning```, ```danger``` | ```false``` | ```default``` |
+| components | An array of components that are within this panel. | Array of Components | ```true``` | [] |
