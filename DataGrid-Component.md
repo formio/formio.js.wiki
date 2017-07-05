@@ -8,3 +8,4 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| components | An array of other components that represent a single row for the data grid. | [] | ```true``` | [] |
