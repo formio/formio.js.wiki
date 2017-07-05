@@ -8,3 +8,22 @@ This component uses the core properties defined within the [Common Parameters](h
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
+| format | The date format that is used for the presentation of the date captured. | Any valid DateTime string | ```true``` | ```yyyy-MM-dd HH:mm a``` |
+| enableDate | If the date picker should be enabled. | Boolean | ```false``` | ```true``` |
+| enableTime | If the time picker should be enabled. | Boolean | ```false``` | ```true``` |
+| defaultDate | The default date value | DateTime string, or a Moment declaration. | ```false``` | |
+| datepickerMode | The initial mode of the date picker when it is opened | One of ```day```, ```year```, ```week```, ```month``` | ```false``` | ```day``` |
+| datePicker | The date picker configurations. See below. | DatePicker Configuration (see below) | ```true``` | see below |
+| timePicker | The time picker configurations. See below. | TimePicker Configuration (see below) | ```true``` | see below |
+
+### DatePicker Configuration
+| Property | Description | Value | Required | Default |
+|----------|-------------|-------|----------|---------|
+| showWeeks | If the date picker should show the weeks interface | boolean | ```false``` | ```true``` |
+| startingDay | The day which is the start of the week, where Sunday is 0. | integer | ```false``` | 0 |
+| minMode | The minimum mode this date picker can be within | One of ```day```, ```year```, ```week```, ```month``` | ```true``` | ```day``` |
+| maxMode | The maximum mode this date picker can be within | One of ```day```, ```year```, ```week```, ```month``` | ```true``` | ```year``` |
+| yearRows | The amount of rows that are shown within the year interface | integer | ```false``` | 4 |
+| yearColumns | The amount of columns that are shown within the year interface | integer | ```false``` | 5 |
+| minDate | The minimum date that can be set within the date picker. | Any DateTime | ```false``` | ```null``` |
+| maxDate | The maximum date that can be set within the date picker. | Any DateTime | ```false``` | ```null``` |
