@@ -44,7 +44,7 @@ Returns an array of components that match the find query criteria. This query is
 // Find all textfields with a specific custom property.
 var utils = require('formiojs/utils');
 var comps = utils.findComponents(form.components, {
-  type: 'textfield',
+  'type': 'textfield',
   'properties.objectId': '2345'
 });
 
