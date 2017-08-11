@@ -80,3 +80,23 @@ Get the value for a components API key, from the given submission. Recursively s
 var utils = require('formiojs/utils');
 var value = utils.getValue(submission, 'myComponent'); // The value or undefined.
 ```
+
+### parseFloat(value)
+
+Extension of standard [parseFloat](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/parseFloat) function, that also clears input string.
+Useful for [Currency component](https://help.form.io/userguide/form-components/#currency).
+
+```javascript
+utils.parseFloat('12,345,678.90'); // -> 12345678.90
+```
+
+### formatAsCurrency(value)
+
+Formats provided value in way how [Currency component](https://help.form.io/userguide/form-components/#currency) uses it.
+
+```javascript
+utils.formatAsCurrency(123.4); // -> '123.40'
+utils.formatAsCurrency(12345678.9); // -> '12,345,678.90'
+utils.formatAsCurrency(12345678.915); // -> '12,345,678.92'
+utils.formatAsCurrency('12345678.915'); // -> '12,345,678.92'
+```
