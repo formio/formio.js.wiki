@@ -135,7 +135,7 @@ formio.loadActions({params:{type: 'email'}}).then(function(emailActions) {
 });
 ```
 
-### `formio.canSubmit()`
+#### `formio.canSubmit()`
 Determines if the currently logged in user can submit this form.
 
 ```js
