@@ -142,6 +142,46 @@ formio.loadSubmission().then(function(submission) {
 
 In addition, this library also provides plugin support to the submissions being made so that libraries like our Offline Mode can be utilized. 
 
+## Static Methods
+
+### `Formio.setBaseUrl(<url>)`
+Sets the base URL to tell this library which root API you are talking with.
+
+```js
+Formio.setBaseUrl('https://forms.myserver.com`);
+```
+
+### `Formio.getBaseUrl()`
+Gets the base url configuration.
+
+### `Formio.setProjectUrl(<url>)`
+Sets the project endpoint url.
+
+```js
+Formio.setProjectUrl('https://myproject.form.io');
+```
+
+### `Formio.setToken(<token>)`
+Sets the JWT Auth token for this library.
+
+### `Formio.getToken()`
+Gets the current users JWT token.
+
+### `Formio.getUser()`
+Gets the current logged in user object out of localStorage.
+
+### `Formio.setUser(<user>)`
+Sets the current user object within localStorage.
+
+### `Formio.loadProjects(<query>)`
+Loads all of the projects that your account has access to.
+
+```js
+Formio.loadProjects().then(function(projects) {
+  console.log(projects);
+});
+```
+
 ## Plugin API
 
 Formio.js can register plugins that can hook into request calls in several ways.
