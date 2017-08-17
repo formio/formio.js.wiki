@@ -167,6 +167,15 @@ Sets the JWT Auth token for this library.
 ### `Formio.getToken()`
 Gets the current users JWT token.
 
+### `Formio.currentUser()`
+Retrieves the current user from the Project api.
+
+```js
+Formio.currentUser().then(function(user) {
+  console.log(user);
+});
+```
+
 ### `Formio.setUser(<user>)`
 Sets the current user object within localStorage.
 
