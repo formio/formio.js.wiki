@@ -148,7 +148,7 @@ In addition, this library also provides plugin support to the submissions being 
 Sets the base URL to tell this library which root API you are talking with.
 
 ```js
-Formio.setBaseUrl('https://forms.myserver.com`);
+Formio.setBaseUrl('https://forms.myserver.com');
 ```
 
 ### `Formio.getBaseUrl()`
