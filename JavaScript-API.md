@@ -184,8 +184,8 @@ The submission context is provided by passing along a single submission endpoint
 var formio = new Formio('https://myproject.form.io/myform/submission/234234234234');
 ```
 
-#### All Project Context API's available
-#### All Form Context API's available
+* All Project Context API's available
+* All Form Context API's available
 
 #### `formio.loadSubmission()`
 Loads the submission.
