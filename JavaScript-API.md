@@ -6,71 +6,75 @@ the desired output. The Formio instance can also access higher level operations,
 you start with.
 
 ```javascript
-var a = new Formio(<path>);
+var formio = new Formio(<path>);
 ```
 
 ## API
 
-`Formio.loadProject()` - Loads the parent Project.
+`formio.loadProject()` - Loads the parent Project.
   - Available to any valid Form.io resource URL.
 
-`Formio.saveProject()` - Saves the parent Project, using the given payload.
+`formio.saveProject()` - Saves the parent Project, using the given payload.
   - Available to any valid Form.io resource URL.
 
-`Formio.deleteProject()` - Deletes the parent Project.
+`formio.deleteProject()` - Deletes the parent Project.
   - Available to any valid Form.io resource URL.
 
-`Formio.loadForms()` - Loads all of the Forms.
+`formio.loadForms()` - Loads all of the Forms.
   - Available to any valid Form.ui resource URL.
 
-`Formio.loadForm()` - Loads the given Form.
+`formio.loadForm()` - Loads the given Form.
   - Requires the initial path to be a specific Form URL.
 
-`Formio.saveForm()` - Saves the given Form, using the given payload.
+`formio.saveForm()` - Saves the given Form, using the given payload.
   - Requires the initial path to be a specific Form URL.
 
-`Formio.deleteForm()` - Deletes the given Form.
+`formio.deleteForm()` - Deletes the given Form.
   - Requires the initial path to be a specific Form URL.
 
-`Formio.loadAction()` - Loads the given Action.
+`formio.loadAction()` - Loads the given Action.
   - Requires the initial path to be a specific Action URL.
 
-`Formio.saveAction()` - Saves the given Action.
+`formio.saveAction()` - Saves the given Action.
   - Requires the initial path to be a specific Action URL.
 
-`Formio.deleteAction()` - Deletes the given Action.
+`formio.deleteAction()` - Deletes the given Action.
   - Requires the initial path to be a specific Action URL.
 
-`Formio.loadActions()` - Loads all of the Actions for a given Form.
+`formio.loadActions()` - Loads all of the Actions for a given Form.
   - Requires the initial path to be a specific Form URL.
 
-`Formio.availableActions()` - Loads all the Actions available for a given Form.
+`formio.availableActions()` - Loads all the Actions available for a given Form.
   - Requires the initial path to be a specific Form URL.
 
-`Formio.availableInfo()` - Loads all the settings available for a given Action.
+`formio.availableInfo()` - Loads all the settings available for a given Action.
   - Requires the initial path to be a specific Form URL.
 
-`Formio.loadSubmissions()` - Loads all of the Submissions for a given Form.
+`formio.loadSubmissions()` - Loads all of the Submissions for a given Form.
   - Requires the initial path to be a specific Form URL.
 
-`Formio.loadSubmission()` - Loads the given Submission.
+`formio.loadSubmission()` - Loads the given Submission.
   - Requires the initial path to be a specific Submission URL.
 
-`Formio.saveSubmission()` - Saves the given Submission, using the given payload.
+`formio.saveSubmission()` - Saves the given Submission, using the given payload.
   - Requires the initial path to be a specific Submission URL.
 
-`Formio.deleteSubmission()` - Deletes the given Submission.
+`formio.deleteSubmission()` - Deletes the given Submission.
   - Requires the initial path to be a specific Submission URL.
 
 ## Examples
 
 ### Loading a Project
 ```javascript
-var a = new Formio('myproject.form.io');
-var myProject = a.loadProject();
+var formio = new Formio('https://myproject.form.io');
+formio.loadProject().then(function(project) {
+  console.log(project);
 
-// Since we started with a Project, we can also load its Forms.
-var myForms = a.loadForms();
+  // Load all the forms.
+  formio.loadForms().then(function(forms) {
+    console.log(forms);
+  });
+});
 ```
 
 ### Loading a Form
