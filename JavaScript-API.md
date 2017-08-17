@@ -70,7 +70,7 @@ formio.loadForms({params: {type: 'resource'}}).then(function(resources) {
 });
 ```
 ## Form Context
-Form context is provided to the Formio class by passing along the URL of the form you wish to load. 
+Form context is provided to the Formio class by passing along the endpoint of the form you wish to reference. 
 
 ```js
 var formio = new Formio('https://myproject.form.io/myform');
@@ -147,69 +147,60 @@ formio.canSubmit().then(function(canSubmit) {
 });
 ```
 
+#### `formio.saveSubmission(<submission>)`
+Saves either a new submission, or updates an existing submission. If you do not provide an ```_id``` along with the submission object, then this is a new submission, however if a ```_id``` is provided, then this becomes an update.
 
-`formio.loadAction()` - Loads the given Action.
-  - Requires the initial path to be a specific Action URL.
-
-`formio.saveAction()` - Saves the given Action.
-  - Requires the initial path to be a specific Action URL.
-
-`formio.deleteAction()` - Deletes the given Action.
-  - Requires the initial path to be a specific Action URL.
-
-`formio.loadActions()` - Loads all of the Actions for a given Form.
-  - Requires the initial path to be a specific Form URL.
-
-`formio.availableActions()` - Loads all the Actions available for a given Form.
-  - Requires the initial path to be a specific Form URL.
-
-`formio.availableInfo()` - Loads all the settings available for a given Action.
-  - Requires the initial path to be a specific Form URL.
-
-`formio.loadSubmissions()` - Loads all of the Submissions for a given Form.
-  - Requires the initial path to be a specific Form URL.
-
-`formio.loadSubmission()` - Loads the given Submission.
-  - Requires the initial path to be a specific Submission URL.
-
-`formio.saveSubmission()` - Saves the given Submission, using the given payload.
-  - Requires the initial path to be a specific Submission URL.
-
-`formio.deleteSubmission()` - Deletes the given Submission.
-  - Requires the initial path to be a specific Submission URL.
-
-## Examples
-
-### Loading a Project
-```javascript
-var formio = new Formio('https://myproject.form.io');
-formio.loadProject().then(function(project) {
-  console.log(project);
-
-  // Load all the forms.
-  formio.loadForms().then(function(forms) {
-    console.log(forms);
-  });
-});
-```
-
-### Loading a Form
-```javascript
+##### Creating a new submission
+```js
 var formio = new Formio('https://myproject.form.io/myform');
-formio.loadForm().then(function(form) {
-  console.log(form);
+formio.saveSubmission({
+  data: {
+    firstName: 'Joe',
+    lastName: 'Smith'
+  }
+}).then(function(created) {
+  console.log(created);
 });
 ```
 
-### Loading a Submission
-```javascript
-var formio = new Formio('https://myproject.form.io/myform/submission/5736076036db24c3c679e778');
+##### Updating an existing submission.
+```js
+var formio = new Formio('https://myproject.form.io/myform');
+formio.saveSubmission({
+  _id: '234234234234234234',
+  data: {
+    firstName: 'Joe',
+    lastName: 'Thompson'
+  }
+}).then(function(updated) {
+  console.log(updated);
+});
+```
+
+### Submission Context
+The submission context is provided by passing along a single submission endpoint to the Formio constructor.
+
+```js
+var formio = new Formio('https://myproject.form.io/myform/submission/234234234234');
+```
+
+#### All Project Context API's available
+#### All Form Context API's available
+
+#### `formio.loadSubmission()`
+Loads the submission.
+
+```js
+var formio = new Formio('https://myproject.form.io/myform/submission/234234234234');
 formio.loadSubmission().then(function(submission) {
   console.log(submission);
 });
 ```
 
-In addition, this library also provides plugin support to the submissions being made so that libraries like our Offline Mode can be utilized. 
+#### `formio.saveSubmission(<submission>)`
+Saves either a new submission, or updates an existing submission. If you do not provide an ```_id``` along with the submission object, then this is a new submission, however if a ```_id``` is provided, then this becomes an update.
+
+***See examples above in the Form Context*** 
 
 ## Static Methods
 
@@ -281,6 +272,8 @@ Formio.loadProjects().then(function(projects) {
 
 ### `Formio.logout()`
 Logs out of the current API and removes the stored JWT token.
+
+In addition, this library also provides plugin support to the submissions being made so that libraries like our Offline Mode can be utilized.
 
 ## Plugin API
 
