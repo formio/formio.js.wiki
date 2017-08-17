@@ -106,5 +106,5 @@ utils.formatAsCurrency('12345678.915'); // -> '12,345,678.92'
 Escapes RegEx characters in provided String value.
 
 ```javascript
-utils.escapeRegExCharacters('[form.io](https://form.io/)'); // -> '\[form\.io\]\(https://form\.io/\)'
+utils.escapeRegExCharacters('[form.io](https://form.io/)'); // -> '\[form\.io\]\(https:\/\/form\.io\)'
 ```
