@@ -210,6 +210,9 @@ Formio.loadProjects().then(function(projects) {
 });
 ```
 
+### `Formio.logout()`
+Logs out of the current API and removes the stored JWT token.
+
 ## Plugin API
 
 Formio.js can register plugins that can hook into request calls in several ways.
