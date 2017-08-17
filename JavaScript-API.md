@@ -123,6 +123,31 @@ formio.loadSubmissions({params:{'data.firstName':'Travis'}}).then(function(submi
 });
 ```
 
+#### `formio.loadActions(<query>)`
+Loads all actions available to this form.
+
+```js
+var formio = new Formio('https://myproject.form.io/myform');
+
+// Give me all email actions attached to this form.
+formio.loadActions({params:{type: 'email}}).then(function(emailActions) {
+  console.log(emailActions);
+});
+```
+
+### `formio.canSubmit()`
+Determines if the currently logged in user can submit this form.
+
+```js
+var formio = new Formio('https://myproject.form.io/myform');
+formio.canSubmit().then(function(canSubmit) {
+  if (canSubmit) {
+    console.log('This user can submit this form!');
+  }
+});
+```
+
+
 `formio.loadAction()` - Loads the given Action.
   - Requires the initial path to be a specific Action URL.
 
