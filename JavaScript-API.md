@@ -6,22 +6,69 @@ the desired output. The Formio instance can also access higher level operations,
 you start with.
 
 ```javascript
-var formio = new Formio(<path>);
+var formio = new Formio(<endpoint>);
+```
+Where ***endpoint*** is any valid API endpoint within Form.io. These URL's can provide a number of different methods depending on the granularity of the endpoint. This allows you to use the same interface but have access to different methods depending on how granular the endpoint url is. 
+
+## Project Context
+The project context is the top-most level of the Form.io API's. This context provides project level information for anything within your project. To declare the Formio object at this context, you simply need to provide the URL for your project like so.
+```js
+var formio = new Formio('https://myproject.form.io');
 ```
 
-## API
+### Project APIs
 
-`formio.loadProject()` - Loads the parent Project.
-  - Available to any valid Form.io resource URL.
+#### `formio.loadProject()`
+This will load the current project in context
 
-`formio.saveProject()` - Saves the parent Project, using the given payload.
-  - Available to any valid Form.io resource URL.
+**Example**
+```js
+var formio = new Formio('https://myproject.form.io');
+formio.loadProject().then(function(project) {
+  console.log(project);
+});
+```
 
-`formio.deleteProject()` - Deletes the parent Project.
-  - Available to any valid Form.io resource URL.
+#### `formio.saveProject(<project>)`
+Saves the parent Project, using the given payload.
 
-`formio.loadForms()` - Loads all of the Forms.
-  - Available to any valid Form.ui resource URL.
+**Example**
+```js
+var formio = new Formio('https://myproject.form.io');
+formio.loadProject().then(function(project) {
+  project.title = 'Changed title';
+  formio.saveProject(project).then(function(saved) {
+    console.log(saved);
+  });
+});
+```
+
+#### `formio.deleteProject()`
+Deletes the parent Project.
+
+**Example**
+```js
+var formio = new Formio('https://myproject.form.io');
+formio.deleteProject();
+```
+
+#### `formio.loadForms(<query>)`
+Loads all of the Forms within a project.
+
+**Example**
+```js
+var formio = new Formio('https://myproject.form.io');
+
+// Load all forms within a project
+formio.loadForms({params: {type: 'form'}}).then(function(forms) {
+  console.log(forms);
+});
+
+// Load all resources within a project
+formio.loadForms({params: {type: 'resource'}}).then(function(resources) {
+  console.log(resources);
+});
+```
 
 `formio.loadForm()` - Loads the given Form.
   - Requires the initial path to be a specific Form URL.
