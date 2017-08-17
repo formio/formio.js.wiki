@@ -176,6 +176,15 @@ Formio.currentUser().then(function(user) {
 });
 ```
 
+### `Formio.accessInfo()`
+Fetches the accessInfo from the current baseURL project.
+
+```js
+Formio.accessInfo().then(function(access) {
+  console.log(access);
+});
+```
+
 ### `Formio.setUser(<user>)`
 Sets the current user object within localStorage.
 
