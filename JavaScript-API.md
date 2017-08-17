@@ -78,7 +78,7 @@ var formio = new Formio('https://myproject.form.io/myform');
 
 The following API methods are available for this context.
 
-#### All Project Context API's
+```All Project Context API's are available```
 
 #### `formio.loadForm()`
 Loads the given Form.
