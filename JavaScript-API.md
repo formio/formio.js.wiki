@@ -167,16 +167,26 @@ Sets the JWT Auth token for this library.
 ### `Formio.getToken()`
 Gets the current users JWT token.
 
-### `Formio.getUser()`
-Gets the current logged in user object out of localStorage.
-
 ### `Formio.setUser(<user>)`
 Sets the current user object within localStorage.
+
+### `Formio.getUser()`
+Gets the current logged in user object out of localStorage.
 
 ### `Formio.loadProjects(<query>)`
 Loads all of the projects that your account has access to.
 
 ```js
+Formio.loadProjects().then(function(projects) {
+  console.log(projects);
+});
+```
+
+### `Formio.clearCache()`
+Clears out the static http request cache. This will ensure that the next API request actually hits the network and gets new data.
+
+```js
+Formio.clearCache();
 Formio.loadProjects().then(function(projects) {
   console.log(projects);
 });
