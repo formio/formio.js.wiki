@@ -130,7 +130,7 @@ Loads all actions available to this form.
 var formio = new Formio('https://myproject.form.io/myform');
 
 // Give me all email actions attached to this form.
-formio.loadActions({params:{type: 'email}}).then(function(emailActions) {
+formio.loadActions({params:{type: 'email'}}).then(function(emailActions) {
   console.log(emailActions);
 });
 ```
