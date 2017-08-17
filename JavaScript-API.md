@@ -69,15 +69,59 @@ formio.loadForms({params: {type: 'resource'}}).then(function(resources) {
   console.log(resources);
 });
 ```
+## Form Context
+Form context is provided to the Formio class by passing along the URL of the form you wish to load. 
 
-`formio.loadForm()` - Loads the given Form.
-  - Requires the initial path to be a specific Form URL.
+```js
+var formio = new Formio('https://myproject.form.io/myform');
+```
 
-`formio.saveForm()` - Saves the given Form, using the given payload.
-  - Requires the initial path to be a specific Form URL.
+The following API methods are available for this context.
 
-`formio.deleteForm()` - Deletes the given Form.
-  - Requires the initial path to be a specific Form URL.
+#### All Project Context API's
+
+#### `formio.loadForm()`
+Loads the given Form.
+
+```js
+var formio = new Formio('https://myproject.form.io/myform');
+formio.loadForm().then(function(form) {
+  console.log(form);
+});
+```
+
+#### `formio.saveForm()`
+Saves the given Form, using the given payload.
+
+```js
+var formio = new Formio('https://myproject.form.io/myform');
+formio.loadForm().then(function(form) {
+  form.title = 'Changed title';
+  formio.saveForm(form).then(function(changed) {
+    console.log(changed);
+  });
+});
+```
+
+#### `formio.deleteForm()`
+Deletes the given Form.
+
+```js
+var formio = new Formio('https://myproject.form.io/myform');
+formio.deleteForm();
+```
+
+#### `formio.loadSubmissions(<query>)`
+Loads all the submissions for this specific form.
+
+```js
+var formio = new Formio('https://myproject.form.io/myform');
+
+// Load all submissions whose first name is "Travis"
+formio.loadSubmissions({params:{'data.firstName':'Travis'}}).then(function(submissions) {
+  console.log(submissions);
+});
+```
 
 `formio.loadAction()` - Loads the given Action.
   - Requires the initial path to be a specific Action URL.
