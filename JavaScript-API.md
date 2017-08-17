@@ -202,6 +202,24 @@ Saves either a new submission, or updates an existing submission. If you do not 
 
 ***See examples above in the Form Context*** 
 
+#### `formio.deleteSubmission()`
+Deletes a submission
+
+```js
+var formio = new Formio('https://myproject.form.io/myform/submission/234234234234');
+formio.deleteSubmission();
+```
+
+#### `formio.getDownloadUrl()`
+Retrieves the PDF download url of this submission.
+
+```js
+var formio = new Formio('https://myproject.form.io/myform/submission/234234234234');
+formio.getDownloadUrl().then(function(url) {
+  console.log(url);
+});
+```
+
 ## Static Methods
 
 ### `Formio.setBaseUrl(<url>)`
