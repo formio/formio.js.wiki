@@ -236,3 +236,60 @@ The following events are available.
 | render | Triggered after the form is done rendering. | The form is rendered and ready to go. |
 | prevPage | Triggered in the wizard when a previous page is navigated | The page information. |
 | nextPage | Triggered in the wizard when the next page is navigated | The page information |
+
+## Hooks
+Hooks allow you to alter the behavior of the form and block the execution of certain functionalities in favor of providing your own logic. A good example of this is to provide a ```beforeSubmit``` hook where you can block the submission and alter the the submission or even perform your own validations. Each hook is provided using the options of the renderer like so.
+
+```
+Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/example', {
+  hooks: {
+    beforeSubmit: (submission, next) => {
+      // Alter the submission
+      submission.data.email = 'me@example.com';
+      
+      // Only call next when we are ready.
+      next();
+    }
+  }
+})
+```
+
+Here is a list of all available hooks within the renderer.
+
+### beforeSubmit(submission, next)
+Allows you to hook into the submit handler before the submission is being made to the server. Each parameter is described as follows.
+
+| Param | Description |
+|-------|-------------|
+| submission | The submission data object that is going to be submitted to the server. This allows you to alter the submission data object in real time. |
+| next | Called when the ```beforeSubmit``` handler is done executing. If you call this method without any arguments, like ```next()```, then this means that no errors should be added to the default form validation. If you wish to introduce your own custom errors, then you can call this method with either a single error object, or an array of errors like the example below. |
+
+#### beforeSubmit: Custom Errors
+It is a very common use case to provide your own custom errors to the submit handler. To achieve this, you can call the ```next``` callback with either a single error object, or an array of errors you wish to introduce to the error handler. Here is an example of how to introduce some custom errors.
+
+```
+Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/example', {
+  hooks: {
+    beforeSubmit: (submission, next) => {
+      // Make a custom ajax call.
+      $.ajax({
+        url: 'https://myserver.com/validate',
+        method: 'POST',
+        data: submission,
+        complete: (errors) => {
+          let submitErrors = null;
+          if (errors) {
+            submitErrors = [];
+            errors.forEach((error) => {
+              submitErrors.push({
+                message: error.toString()
+              });
+            });
+          }
+          next(submitErrors);
+        }
+      });
+    }
+  }
+})
+```
