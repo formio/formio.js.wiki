@@ -8,8 +8,7 @@ This library includes a robust, plain JavaScript, form rendering engine that is 
     <script src='https://unpkg.com/formiojs@2.3.4/dist/formio.form.min.js'></script>
     <script type='text/javascript'>
       window.onload = function() {
-        var form = new FormioForm(document.getElementById('formio'));
-        form.form = {
+        Formio.createForm(document.getElementById('formio'), {
           components: [
             {
               type: 'textfield',
@@ -32,7 +31,7 @@ This library includes a robust, plain JavaScript, form rendering engine that is 
               theme: 'primary'
             }
           ]
-        };
+        });
       };
     </script>
   </head>
@@ -52,8 +51,7 @@ You can also use this renderer with Forms generated using Form.io using the ```s
     <script src='https://unpkg.com/formiojs@2.3.4/dist/formio.form.min.js'></script>
     <script type='text/javascript'>
       window.onload = function() {
-        var form = new FormioForm(document.getElementById('formio'));
-        form.src = 'https://examples.form.io/example';
+        Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/example');
       };
     </script>
   </head>
@@ -67,27 +65,8 @@ This will render the following form within your application.
 
 ![Alt text](https://monosnap.com/file/iOZ1yB0wPntJLWQwyhdt7ucToLHEfF.png)
 
-## Wizard Rendering
-This library can also be used to render a form wizard within your application using the Wizard library.
-
-```html
-<html>
-  <head>
-    <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css'>
-    <link rel='stylesheet' href='https://unpkg.com/formiojs@2.3.4/dist/formio.wizard.min.css'>
-    <script src='https://unpkg.com/formiojs@2.3.4/dist/formio.form.min.js'></script>
-    <script type='text/javascript'>
-      window.onload = function() {
-        var form = new FormioWizard(document.getElementById('formio'));
-        form.src = 'https://examples.form.io/wizard';
-      };
-    </script>
-  </head>
-  <body>
-    <div id='formio'></div>
-  </body>
-</html>
-```
+## Formio.createForm
+This method is a factory method that will create an instance of a ```FormioForm``` class based on the display type of the form. For example, if you set your form to render as a wizard, then this factory will load the form, read the display property of the form, and then create an instance of either ```FormioForm```, ```FormioWizard```, or ```FormioPDF``` based on the display of the form.
 
 ## Form Embedding
 You can also use this library as a JavaScript embedding of the form using a single line of code. For example, to embed the https://examples.form.io/example form within your application you can simply use the following embed code.
@@ -99,22 +78,25 @@ You can also use this library as a JavaScript embedding of the form using a sing
 For an example of how this looks and works, check out the following [Form.io Form Embedding CodePen](http://codepen.io/travist/pen/ggQOBa)
 
 ## Using the Form Renderer
-The form renderer is utilized by creating an instance of the ```FormioForm``` class. This class has the following signature.
+The form renderer is utilized by creating an instance of the ```FormioForm``` class. This class can be created using the ```Formio.createForm``` method as follows.
 
 ```js
-var form = new Formio([element], [options]);
+Formio.createForm([element], [src|form], [options]).then((form) => {
+
+});
 ```
 
 | Property | Description | Example |
 |----------|-------------|---------|
 | element | The HTML DOM element you would like to render the form within. | document.getElementById('formio') |
+| src|form | Either the URL of the form, or the form JSON object |
 | options | The options to alter behavior of the rendering. | See below |
 
 ### Options
 The following options are available and can be provided to the renderer as follows.
 
 ```
-var form = new Formio(document.getElementById('formio'), {
+Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/example', {
   readOnly: true
 });
 ```
@@ -125,6 +107,7 @@ var form = new Formio(document.getElementById('formio'), {
 | noAlerts | If the form should not render the alerts dialog on top of the form. Pass "true" to disable. | false |
 | i18n | An instance the translation you would like to provide to the renderer. | See [this file](https://github.com/formio/formio.js/blob/master/src/locals/en.js) for an example. |
 | template | Provides a way to hook into the generation of the rendering of each element. | See [templating section]() |
+| hooks | An object that describes the hooks that are applied to the form. See hooks section below. |
 | inputsOnly | If you wish to only show the inputs only and no labels, etc. | false |
 
 ## Rendering a Form
