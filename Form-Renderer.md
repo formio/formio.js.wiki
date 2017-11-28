@@ -110,6 +110,15 @@ Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/e
 | hooks | An object that describes the hooks that are applied to the form. See hooks section below. |
 | inputsOnly | If you wish to only show the inputs only and no labels, etc. | false |
 
+The following options are available only on wizard based forms.
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| buttonSettings.showCancel | If the cancel button should be shown | true |
+| buttonSettings.showNext| If the next button should be shown | true |
+| buttonSettings.showPrevious | If the previous button should be shown | true |
+| breadcrumbSettings.clickable | If the breadcrumb bar is clickable | true |
+
 ## Rendering a Form
 These are two ways to render a form. By either providing the JSON schema to the form, or by providing the Form.io Embed URL to the object. Both of these work as follows.
 
