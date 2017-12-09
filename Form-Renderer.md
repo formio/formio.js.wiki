@@ -124,8 +124,7 @@ These are two ways to render a form. By either providing the JSON schema to the 
 
 ### Render a JSON schema form
 ```js
-var form = new FormioForm(document.getElementById('formio'));
-form.form = {
+Formio.createForm(document.getElementById('formio'), {
   components: [
     {
       type: 'textfield',
@@ -148,44 +147,43 @@ form.form = {
       theme: 'primary'
     }
   ]
-};
+});
 ```
 
 ### Render a Form URL from [Form.io](https://form.io)
 ```js
-var form = new FormioForm(document.getElementById('formio'));
-form.src = 'https://examples.form.io/example';
+Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/example');
 ```
 
 ## Setting the Submission
 Once you have the form rendered, the next thing you can do is set the submission of the form. This can be done with the ```submission``` property of the form renderer like so.
 
 ```js
-var form = new FormioForm(document.getElementById('formio'));
-form.src = 'https://examples.form.io/example';
-form.submission = {
-  data: {
-    firstName: 'Joe',
-    lastName: 'Smith',
-    email: 'joe@example.com'
-  }
-};
+Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/example').then(function(form) {
+  form.submission = {
+    data: {
+      firstName: 'Joe',
+      lastName: 'Smith',
+      email: 'joe@example.com'
+    }
+  };
+});
 ```
 
 You can also make this a "read-only" submission view by setting the ```readOnly``` property on the form renderer.
 
 ```js
-var form = new FormioForm(document.getElementById('formio'), {
+Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/example', {
   readOnly: true
+}).then(function(form) {
+  form.submission = {
+    data: {
+      firstName: 'Joe',
+      lastName: 'Smith',
+      email: 'joe@example.com'
+    }
+  };
 });
-form.src = 'https://examples.form.io/example';
-form.submission = {
-  data: {
-    firstName: 'Joe',
-    lastName: 'Smith',
-    email: 'joe@example.com'
-  }
-};
 ```
 
 ## Instance Methods
