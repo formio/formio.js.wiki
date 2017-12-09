@@ -4,8 +4,8 @@ This library includes a robust, plain JavaScript, form rendering engine that is 
 <html>
   <head>
     <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css'>
-    <link rel='stylesheet' href='https://unpkg.com/formiojs@2.3.4/dist/formio.form.min.css'>
-    <script src='https://unpkg.com/formiojs@2.3.4/dist/formio.form.min.js'></script>
+    <link rel='stylesheet' href='https://unpkg.com/formiojs@latest/dist/formio.full.min.css'>
+    <script src='https://unpkg.com/formiojs@latest/dist/formio.full.min.js'></script>
     <script type='text/javascript'>
       window.onload = function() {
         Formio.createForm(document.getElementById('formio'), {
@@ -47,8 +47,8 @@ You can also use this renderer with Forms generated using Form.io using the ```s
 <html>
   <head>
     <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css'>
-    <link rel='stylesheet' href='https://unpkg.com/formiojs@2.3.4/dist/formio.form.min.css'>
-    <script src='https://unpkg.com/formiojs@2.3.4/dist/formio.form.min.js'></script>
+    <link rel='stylesheet' href='https://unpkg.com/formiojs@latest/dist/formio.full.min.css'>
+    <script src='https://unpkg.com/formiojs@latest/dist/formio.full.min.js'></script>
     <script type='text/javascript'>
       window.onload = function() {
         Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/example');
