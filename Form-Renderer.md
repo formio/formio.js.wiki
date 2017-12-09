@@ -203,16 +203,16 @@ Once a form is created, it will create an instance of the ```FormioForm``` class
 Another major element of the Form renderer is to register for a triggered event within the Form renderer. For example, you may wish to register for the ```error``` event and handle that within your application. Or you may wish to know when the user submits the form so that you can handle the submission object within your application. This uses the event system to notify your application of certain events from happening. For example, you could handle the submission and errors of the form doing the following.
 
 ```ts
-var form = new FormioForm(document.getElementById('formio'), {
+Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/example', {
   readOnly: true
+}).then(function(form) {
+  form.on('submit', (submission) => {
+    console.log('The form was just submitted!!!);
+  });
+  form.on('error', (errors) => {
+    console.log('We have errors!');
+  })
 });
-form.src = 'https://examples.form.io/example';
-form.on('submit', (submission) => {
-  console.log('The form was just submitted!!!);
-});
-form.on('error', (errors) => {
-  console.log('We have errors!');
-})
 ```
 
 The following events are available.
