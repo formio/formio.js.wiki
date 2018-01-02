@@ -207,7 +207,7 @@ Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/e
   readOnly: true
 }).then(function(form) {
   form.on('submit', (submission) => {
-    console.log('The form was just submitted!!!);
+    console.log('The form was just submitted!!!');
   });
   form.on('error', (errors) => {
     console.log('We have errors!');
