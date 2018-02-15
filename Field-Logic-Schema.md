@@ -64,7 +64,7 @@ The value action will set the value of the component when the trigger evaluated 
 ```
 {
   type: 'value',
-  value: 'javascript that returns the new value' // Can use interpolation with available variables of row, data, component and result (returned from trigger).
+  value: 'javascript that returns the new value' // Will be evaluated with available variables of row, data, component and result (returned from trigger).
 }
 ```
 
