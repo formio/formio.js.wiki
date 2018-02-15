@@ -36,7 +36,7 @@ Options are:
 ```
 {
   type: 'json',
-  json: '' // JSON Logic object that returns true or false.
+  json: {} // JSON Logic object that returns true or false.
 }
 ```
 
