@@ -70,4 +70,3 @@ The value action will set the value of the component when the trigger evaluated 
 
 ### Validation action
 This action is in development. It will trigger custom validation on the field.
-</div>
