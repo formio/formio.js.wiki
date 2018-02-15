@@ -7,7 +7,7 @@ logic: {
 }
 ```
 
-### Trigger
+### Triggers
 Trigger object - The trigger object contains a type and definition property. The definition property is different depending on the trigger type. When evaluated to true it will then apply the actions.
 
 Options are:
@@ -68,5 +68,5 @@ The value action will set the value of the component when the trigger evaluated 
 }
 ```
 
-### Validation action
+#### Validation action
 This action is in development. It will trigger custom validation on the field.
