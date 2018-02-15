@@ -21,6 +21,80 @@ Every component that can be rendered within a form also adheres to a JSON schema
 | validate | Determines validation criteria for this component | Object with the following properties. <ul><li><strong>required</strong> - If the field is required</li><li><strong>minLength</strong> - For text input, this checks the minimum length of text for valid input</li><li><strong>maxLength</strong> - For text inputs, this checks the maximum length of text for valid input</li><li><strong>pattern</strong> - For text input, this checks the text agains a Regular expression pattern.</li><li><strong>custom</strong> - A custom javascript based validation or a JSON object for using JSON Logic</li></ul> | no | `{required: false}` |
 | conditional | Determines when this component should be added to the form for both processing and input. | Object with the following properties. <ul><li><strong>show</strong> - If the field should show if the condition is true</li><li><strong>when</strong> - The field API key that it should compare its value against to determine if the condition is triggered.</li><li><strong>eq</strong> - The value that should be checked against the comparison component</li><li><strong>json</strong> - The [JSON Logic](http://jsonlogic.com/) to determine if this component is conditionally available.</li></ul> | no | |
 | errors | Allows customizable errors to be displayed for each component when an error occurs. This is an object with the following keys <ul><li>required</li><li>min</li><li>max</li><li>minLength</li><li>maxLength</li><li>invalid_email</li><li>invalid_date</li><li>pattern</li><li>custom</li></ul> | An object where the keys are provided in previous cell, and the values are the strings you wish to display. Each string has the **{{ field }}** to use within the string. Example. <pre>{"required": "{{ field }} is required. Try again."}</pre> | no |
+| logic | Allows changing the component definition in reaction to data entered in a form. For example, changing a field to required, disabled or hidden when a value is entered. | An object that contains a trigger object and an array of action objects.
+
+```
+logic: {
+  trigger: {}
+  actions: []
+}
+```
+
+### Trigger
+Trigger object - The trigger object contains a type and definition property. The definition property is different depending on the trigger type. When evaluated to true it will then apply the actions.
+
+Options are:
+
+#### Simple Trigger:
+```
+{
+  type: 'simple',
+  simple: {
+    when: 'triggerFieldKey',
+    eq: 'Value to equal',
+    show: true // To trigger or not when the value is equal
+  }
+}
+```
+
+#### Javascript Trigger
+```
+{
+  type: 'javascript',
+  javascript: 'result = customJavascriptReturningFalsyValue;'
+}
+```
+
+#### JSON Logic Trigger
+```
+{
+  type: 'json',
+  json: '' // JSON Logic object that returns true or false.
+}
+```
+
+### Actions
+Action object - a definition of an action to be applied to a component when the trigger evaluated to true. There are various options for the action type.
+
+#### Property action
+The property action will change a property on the component and then redraw the component to ensure the property change is applied.
+
+```
+{
+  type: 'property',
+  property: {
+    type: 'boolean|string', // If the property is a boolean, set 'boolean'. Otherwise set 'string'.
+    value: 'validate.required', // The path to the property on the component definition.
+  },
+  state: true|false // If type is boolean, set to true or false.
+  text: 'The text is {{ myfield }}' // If type is string, the string to assign. Can use interpolation with available variables of row, data, component and result (returned from trigger).
+}
+```
+
+#### Value action
+The value action will set the value of the component when the trigger evaluated to true.
+
+```
+{
+  type: 'value',
+  value: 'javascript that returns the new value' // Can use interpolation with available variables of row, data, component and result (returned from trigger).
+}
+```
+
+### Validation action
+This action is in development. It will trigger custom validation on the field.
+| no ||
+
 
 Below is a list of all Form Components and the JSON schema specification for each component. The following components are allowed.
 
