@@ -1,10 +1,12 @@
 An object that contains a trigger object and an array of action objects.
 
 ```
-logic: {
-  trigger: {}
-  actions: [{}, {}]
-}
+logic: [
+  {
+    trigger: {}
+    actions: [{}, {}]
+  }
+]
 ```
 
 ### Triggers
