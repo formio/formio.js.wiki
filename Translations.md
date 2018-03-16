@@ -56,7 +56,6 @@ Here is a list of some helpful defaults:
   pattern : "{{field}} does not match the pattern {{pattern}}"
   previous : "Previous"
   required : "{{field}} is required"
-  stripe : "{{stripe}}"
 }
 ```
 
