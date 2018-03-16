@@ -39,7 +39,7 @@ Formio.createForm(document.getElementById('formio'), 'https://wzddkgsfhfvtlmv.fo
 A few things to note about form translations. First, the default language can be set at form creation, in this example it's set to Spanish. Secondly, users can translate the Form.io English defaults. As a result, the system can be configured   to match the users needs. The example above will change the `submit` to read `Complete` instead. Finally, {{}} syntax can be used to fetch field values or other field properties like length or regex expressions. 
 
 ## Form Defaults
-Here is a list of helpful defaults:
+Here is a list of some helpful defaults:
 
 ```ts
 {
