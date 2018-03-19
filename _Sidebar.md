@@ -39,5 +39,6 @@
   * [Field Logic Schema](https://github.com/formio/formio.js/wiki/Field-Logic-Schema)
   * [Role-Permission Schema](https://github.com/formio/formio.js/wiki/Role-Permission-Schema)
   * [Translations](https://github.com/formio/formio.js/wiki/Translations)
+    * [Phraseapp](https://github.com/formio/formio.js/wiki/Phraseapp)
 
 
