@@ -3,4 +3,4 @@ Phraseapp is an external technology that allows users create and export a transl
 ## Form Construction
 
 ## Public Demo 
-TO sample this development experince please view our [technical demo]('https://jsfiddle.net/Formio/brngocw5/embedded'). For any additional questions as it relates to Phraseapp please refer to their [Official Documentation](https://phraseapp.com/docs/). Finally, for any Angular 4 in-context example please reference our angular-formio [wiki page](https://github.com/formio/angular-formio/wiki/Phraseapp)
+To sample this development experience, please view our [technical demo]('https://jsfiddle.net/Formio/brngocw5/embedded'). For any additional questions as it relates to Phraseapp, please refer to their [official documentation](https://phraseapp.com/docs/). Finally, for any Angular 2+ in-context example please reference our angular-formio [wiki page](https://github.com/formio/angular-formio/wiki/Phraseapp)
