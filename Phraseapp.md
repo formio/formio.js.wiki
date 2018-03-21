@@ -3,9 +3,4 @@ Phraseapp is an external technology that allows users create and export a transl
 ## Form Construction
 
 ## Public Demo 
-```js
-<iframe
-  style="width: 100%; height: 300px"
-  src="https://jsfiddle.net/Formio/brngocw5/embedded/">
-</iframe>
-```
+This is an inline $[https://jsfiddle.net/Formio/brngocw5/embedded/] fiddle looking link
