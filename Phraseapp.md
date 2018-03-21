@@ -26,6 +26,28 @@ Creating a form that can interface with phrase app can be done either manually o
     };
 ``` 
 
+Notice how several value properties are surrounded by [[__prase_<content>__]] notation. This ties into the Phraseapp config so the module can identify which items to edit.
+
+```js
+ window.PHRASEAPP_CONFIG = {
+      projectId: '<YourProjectId>',
+      prefix: '[[__',
+      suffix: "__]]"
+    };
+```
+
+Finally, create and define the phraseapp script that will pull and include the phraseapp in-context-editor like so:
+
+```js
+    (function() {
+      var phraseapp = document.createElement('script');
+      phraseapp.type = 'text/javascript';
+      phraseapp.async = true;
+      phraseapp.src = ['https://', 'phraseapp.com/assets/in-context-editor/2.0/app.js?', new Date().getTime()].join('');
+      var s = document.getElementsByTagName('script')[0];
+      s.parentNode.insertBefore(phraseapp, s);
+    })();
+```
 
 ## Public Demo 
 To sample this development experience, please view our [technical demo]('https://jsfiddle.net/Formio/brngocw5/embedded'). For any additional questions as it relates to Phraseapp, please refer to their [official documentation](https://phraseapp.com/docs/). Finally, for any Angular 2+ in-context example please reference our angular-formio [wiki page](https://github.com/formio/angular-formio/wiki/Phraseapp).
