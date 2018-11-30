@@ -16,7 +16,7 @@ The columns definition is defined as an array of column configurations. For exam
 ```json
 {
   "type": "columns",
-  "components": [
+  "columns": [
     {
       ... COLUMN CONFIGURATION ...
     },
