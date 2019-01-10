@@ -36,6 +36,7 @@
     * [TextField](https://github.com/formio/formio.js/wiki/TextField-Component)
     * [Time](https://github.com/formio/formio.js/wiki/Time-Component)
     * [Well](https://github.com/formio/formio.js/wiki/Well-Component)
+    * [reCAPTCHA](https://github.com/formio/formio.js/wiki/reCAPTCHA-component)
   * [Field Logic Schema](https://github.com/formio/formio.js/wiki/Field-Logic-Schema)
   * [Role-Permission Schema](https://github.com/formio/formio.js/wiki/Role-Permission-Schema)
   * [Translations](https://github.com/formio/formio.js/wiki/Translations)
