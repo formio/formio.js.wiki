@@ -42,3 +42,4 @@ The schema that determines who has access to certain actions within the Form.io 
 |----------|-------------|--------|
 | type | The type of permission the roles have been assigned. | ```create_own```, ```create_all``, ```read_own```, ```read_all```, ```edit_own```, ```edit_all```, ```delete_own```, ```delete_all``` |
 | roles | An array of Role IDs that are assigned to this role-permission type. | An array of Role ID's |
+ 
