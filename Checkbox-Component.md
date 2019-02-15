@@ -1,4 +1,4 @@
-## JSON Schema
+## JSON Schema - test
 The JSON Schema definition for this component is defined as follows.
 
 ### Core Properties
