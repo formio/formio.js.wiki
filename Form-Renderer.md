@@ -284,21 +284,22 @@ Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/e
 })
 ```
 
-### beforeNext(submission, next)
-Allows you to hook into the submit handler before the submission is being made to the server. Each parameter is described as follows.
+### beforeNext(currentPage, submission, next)
+Allows you to hook into the submit handler before the switching to next page. Each parameter is described as follows.
 
 | Param | Description |
 |-------|-------------|
+| currentPage | The current page data object. This allows you to use page data for your submissions on each page. |
 | submission | The submission data object that is going to be submitted to the server. This allows you to alter the submission data object in real time. |
-| next | Called when the ```beforeSubmit``` handler is done executing. If you call this method without any arguments, like ```next()```, then this means that no errors should be added to the default form validation. If you wish to introduce your own custom errors, then you can call this method with either a single error object, or an array of errors like the example below. |
+| next | Called when the ```beforeNext``` handler is done executing. If you call this method without any arguments, like ```next()```, then this means that no errors should be added to the default form validation. If you wish to introduce your own custom errors, then you can call this method with either a single error object, or an array of errors like the example below. |
 
-#### beforeSubmit: Custom Errors
-It is a very common use case to provide your own custom errors to the submit handler. To achieve this, you can call the ```next``` callback with either a single error object, or an array of errors you wish to introduce to the error handler. Here is an example of how to introduce some custom errors.
+#### beforeNext: Custom Errors
+It is a very common use case to provide your own custom errors to the submit handler before user switching to next page. To achieve this, you can call the ```next``` callback with either a single error object, or an array of errors you wish to introduce to the error handler. Here is an example of how to introduce some custom errors.
 
 ```
 Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/example', {
   hooks: {
-    beforeSubmit: (submission, next) => {
+    beforeNext: (currentPage, submission, next) => {
       // Make a custom ajax call.
       $.ajax({
         url: 'https://myserver.com/validate',
