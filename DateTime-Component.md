@@ -1,3 +1,24 @@
+## Timezones
+
+### Storage on server
+
+Datetime component value is always saved on server in UTC timezone (for any renderer and any portal (portal.form.io / beta.form.io))
+
+### Display
+1. On portal.form.io (and on everything else that uses 2.x renderer) date is shown in timezone of viewer
+2. On beta.form.io (and on everything else that uses 3.x renderer) there are following 4 options available for display timezone logic:
+    * `viewer` - works same as on 2.x renderer - shows in timezone of viewer
+    * `submission` - shows in timezone of submitter (taken from submission metadata field which has name of timezone and offset https://screencast.com/t/g8P6MF76k9 )
+    * `location` - shows in same timezone for everyone. Timezone is explicitly defined in component settings (in 'Select Timezone' dropdown)
+    * `utc` - shows in UTC timezone for everyone
+3.  On alpha.form.io (and on anything else that uses 4.x) - it should work same as on 3.x
+### CSV export
+In general, both portal.form.io and beta.form.io have same logic on server: they use 'Display in Timezone' field to define what value of datetime component to put in CSV cell:
+   * `viewer` - exports date in viewer's timezone (uses `timezone` query parameter from portal request)
+        * beta.form.io portal does send current viewer's timezone as query parameter: https://screencast.com/t/pxJEz2qQx8
+        * portal.form.io doesn't send this query parameter, so on portal.form.io in case of 'viewer' option it will export it as it is saved on server (in UTC)
+   * `submission`, `location`, `utc` - works same as when just viewing the submission
+
 ## JSON Schema
 The JSON Schema definition for this component is defined as follows.
 
