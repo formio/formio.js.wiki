@@ -3,7 +3,7 @@
 ## Introduction
 The 4.x branch of the formio.js library (and corresponding framework libraries) have some significant enhancements and improvements. This page will outline the changes and how you can use them to further customize your form.io forms.
 
-There are three primary ways that the 4.x branch has changed. 
+There are three primary ways that the 4.x branch has changed from the 3.x branch.
 
 1. **Instantiation of components**
 
@@ -81,6 +81,39 @@ Templates can be shared by multiple components. For example, the ```input``` tem
 If you set a template for 'input-number' it will only override the input template for number components. If you set a template for 'input-number-total' it would only override the input template for a number component with the property name of 'total';
 
 ### Render modes
+In addition to templates, there are a few render modes that allow different representations of the same component. The default mode is ```form``` which will render all the components as form components. Another common mode is ```html`` which will render an html only representation of the component without any form elements like inputs. This is useful for displaying data. 
+
+The built in render modes are:
+ - form - The default render to render as a form.
+ - html - Render the data as generic html, instead of a form.
+ - flat - Similar to form but will flatten out components like tabs and wizards that tend to hide data.
+ - builder - A builder view of a component (not frequently used outside of the form builder).
+
+To set the render mode, set it on the options when instantiating a form.
+
+```javascript
+import { Form } from 'formiojs';
+
+const form = new Form(document.getElementById('formio'), 'https://examples.form.io/example', {
+  renderMode: 'html'
+});
+```
+
+You can even create your own render modes and use them with your forms.
+
+```javascript
+import { Form, Templates } from 'formiojs';
+
+Templates.current = {
+  input: {
+    foo: '<div>bar</div>'
+  }
+};
+
+const form = new Form(document.getElementById('formio'), 'https://examples.form.io/example', {
+  renderMode: 'foo'
+});
+```
 
 ## Refs
 
