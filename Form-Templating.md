@@ -115,9 +115,12 @@ const form = new Form(document.getElementById('formio'), 'https://examples.form.
 });
 ```
 ## Custom Components
+You can create custom components using the same lifecycle methods. 
+
+An example can be found at [https://github.com/formio/react-app-starterkit/blob/master/src/components/CheckMatrix.js](https://github.com/formio/react-app-starterkit/blob/master/src/components/CheckMatrix.js)
 
 ### Refs
-With the form.io templating functionality, the underlying DOM structure can be very different, event custom. Because of this, adding events to the DOM necessitates being able to find the right part of the DOM to add the events. In order to do this, the formio.js library uses ```refs``` to refer to parts of the DOM. These can then be selected regardless of where they are in the DOM.
+With the form.io templating functionality, the underlying DOM structure can be very different, even entirely custom. Because of this, adding events to the DOM necessitates being able to find the right part of the DOM to add the events. In order to do this, the formio.js library uses ```refs``` to refer to parts of the DOM. These can then be selected regardless of where they are in the DOM.
 
 When rendering a template, you can use the ref attribute to set a reference string. Then in the attach phase, you can get any DOM elements that have that ref, regardless of where they are. In order to facilitate this, formio.js has a "loadRefs" function that can find all the refs and adds them to ```this.refs```. 
 
@@ -171,5 +174,9 @@ class MyComponent extends Component {
 
 Components.addComponent('mycomponent', MyComponent);
 ```
+
+### Layout component refs
+
+Layout components can contain other components within them. This usually includes other components of the same type. For this reason be careful with refs in layout components and be sure to append the component id to each key. This is so that loadRefs only selects the refs for that component and not any nested components.
 
 ## Server Side Rendering
