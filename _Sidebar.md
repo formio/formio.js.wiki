@@ -1,6 +1,7 @@
 #### [Home](https://github.com/formio/formio.js/wiki)
 #### [JavaScript API](https://github.com/formio/formio.js/wiki/JavaScript-API)
 #### [Form Renderer](https://github.com/formio/formio.js/wiki/Form-Renderer)
+#### [Form Templating](https://github.com/formio/formio.js/wiki/Form-Templating)
 #### [Form Utilities](https://github.com/formio/formio.js/wiki/Form-Utilities)
 #### [Form JSON Specification](https://github.com/formio/formio.js/wiki/Form-JSON-Schema)
   * [Form Components](https://github.com/formio/formio.js/wiki/Components-JSON-Schema)
