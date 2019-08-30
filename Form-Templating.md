@@ -68,6 +68,21 @@ Templates.setTemplate('input', {
 });
 ```
 
+### Specific templates
+Templates can be shared by multiple components. For example, the ```input``` template is used by many component to render the html input element. Sometimes you may want to override it for only certain components but not all components. You can do this by setting the template name to include the specific information. This can either be the component type or the component property name (api key). You can even do both. The renderer will search in this order for the first match to determine which component to select:
+
+```javascript
+  `${templateName}-${component.type}-${component.key}`,
+  `${templateName}-${component.type}`,
+  `${templateName}-${component.key}`,
+  `${templateName}`,
+];
+```
+
+If you set a template for 'input-number' it will only override the input template for number components. If you set a template for 'input-number-total' it would only override the input template for a number component with the property name of 'total';
+
+### Render modes
+
 ## Refs
 
 ## Custom Components
