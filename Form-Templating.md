@@ -177,6 +177,36 @@ Components.addComponent('mycomponent', MyComponent);
 
 ### Layout component refs
 
-Layout components can contain other components within them. This usually includes other components of the same type. For this reason be careful with refs in layout components and be sure to append the component id to each key. This is so that loadRefs only selects the refs for that component and not any nested components.
+Layout components can contain other components within them including other components of the same type. For this reason be careful with refs in layout components and be sure to append the component id to each key. This is so that loadRefs only selects the refs for that component and not any nested components.
 
 ## Server Side Rendering
+
+One of the goals of the 4.x branch was to make the formio.js renderer compatible with server side rendering. While this should be compatible with it due to the changes that were made, we haven't had a chance to fully test it out yet. We would greatly welcome some help in testing this out.
+
+Here is how it is designed to work:
+
+On the server side:
+```javascript
+import { Form } from 'formiojs';
+
+// Instead of a URL, you can also use a form definition JSON instead.
+const form = new Form('https://examples.form.io/example');
+form.ready.then(function(instance) {
+  const html = instance.render();
+  // At this point you can put the html in the page.
+});
+```
+
+On the client side:
+```javascript
+import { Form } from 'formiojs';
+
+const form = new Form('https://examples.form.io/example');
+// Find the DOM element wherever it is.
+const element = document.getElementById('formio');
+form.ready.then(function(instance) {
+  instance.attach(element);
+});
+```
+
+We welcome your feedback on how to improve this process. Please contact support with any help or suggestions.
