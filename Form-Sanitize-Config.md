@@ -4,10 +4,10 @@ Properties, see [Dompurify Doc](https://github.com/cure53/DOMPurify#can-i-config
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| addTag | (Array). If you wish to add new tags to the form renderer  | Empty |
+| addTag | (Array). If you wish to add new tags to the form renderer  | default |
 | addAttr |(Array). If you wish to add new attributes to the form renderer. | `['ref', 'target']` |
-| allowedTags | (Array). Allow the tag created renders in the form. | Empty |
-| allowedAttrs |(Array). Allow the attrs created renders in the form. | Empty |
+| allowedTags | (Array). Allow the tag created renders in the form. | default |
+| allowedAttrs |(Array). Allow the attrs created renders in the form. | default |
  
 
 Default Sanitize Config, [Default TAGs ATTRIBUTEs whitelist & blacklist](https://github.com/cure53/DOMPurify/wiki/Default-TAGs-ATTRIBUTEs-whitelist-&-blacklist):
