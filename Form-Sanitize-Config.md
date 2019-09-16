@@ -2,12 +2,13 @@ In order to configure the render to modify sanitize configuration, you can use `
 
 Properties, see [Dompurify Doc](https://github.com/cure53/DOMPurify#can-i-configure-dompurify):
 
-| Option | Description | Default |
-|--------|-------------|---------|
-| addTag | (Array). If you wish to add new tags to the form renderer  | default |
-| addAttr |(Array). If you wish to add new attributes to the form renderer. | `['ref', 'target']` |
-| allowedTags | (Array). Allow the tag created renders in the form. | default |
-| allowedAttrs |(Array). Allow the attrs created renders in the form. | default |
+| Option | Description | Default | Dompurify Property |
+|--------|-------------|---------|--------------------|
+| addTag | (Array). If you wish to add new tags to the form renderer  | default | ADD_TAGS |
+| addAttr |(Array). If you wish to add new attributes to the form renderer. | `['ref', 'target']` | ADD_ATTR |
+| allowedTags | (Array). Allow the tag created renders in the form. | default | ALLOWED_TAGS |
+| allowedAttrs |(Array). Allow the attrs created renders in the form. | default | ALLOWED_ATTR |
+| allowedUriRegex |(RegExp). Allow the URI RegExp in form renderer. | default | ALLOWED_URI_REGEXP |
  
 
 Default Sanitize Config, [Default TAGs ATTRIBUTEs whitelist & blacklist](https://github.com/cure53/DOMPurify/wiki/Default-TAGs-ATTRIBUTEs-whitelist-&-blacklist):
