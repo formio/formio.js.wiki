@@ -1,0 +1,78 @@
+In order to configure the render to modify sanitize configuration, you can use `sanitizeConfig` in the form settings.
+
+Properties, see [Dompurify Doc](https://github.com/cure53/DOMPurify#can-i-configure-dompurify):
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| addTag | (Array). If you wish to add new tags to the form renderer  | Empty |
+| addAttr |(Array). If you wish to add new attributes to the form renderer. | `['ref', 'target']` |
+| allowedTags | (Array). Allow the tag created renders in the form. | Empty |
+| allowedAttrs |(Array). Allow the attrs created renders in the form. | Empty |
+ 
+
+Default Sanitize Config, [Default TAGs ATTRIBUTEs whitelist & blacklist](https://github.com/cure53/DOMPurify/wiki/Default-TAGs-ATTRIBUTEs-whitelist-&-blacklist):
+
+```
+// Dompurify configuration
+  const sanitizeOptions = {
+    ADD_ATTR: ['ref', 'target'],
+    USE_PROFILES: { html: true }
+  };
+```
+
+```html
+<html>
+  <head>
+    <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css'>
+    <link rel='stylesheet' href='https://unpkg.com/formiojs@latest/dist/formio.full.min.css'>
+    <script src='https://unpkg.com/formiojs@latest/dist/formio.full.min.js'></script>
+    <script type='text/javascript'>
+      window.onload = function() {
+        Formio.createForm(document.getElementById('formio'), {
+          components: [
+            {
+              type: 'textfield',
+              key: 'firstName',
+              label: 'First Name',
+              placeholder: 'Enter your first name.',
+              input: true
+            },
+            {
+              type: 'textfield',
+              key: 'lastName',
+              label: 'Last Name',
+              placeholder: 'Enter your last name',
+              input: true
+            },
+            {
+              "html": "<figure class=\"media\"><oembed url=\"https://www.youtube.com/watch?v=zEvzW_sSXk0\"></oembed></figure>",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content",
+              "type": "content",
+              "dataGridLabel": false,
+              "input": false
+          },
+            {
+              type: 'button',
+              action: 'submit',
+              label: 'Submit',
+              theme: 'primary'
+            }
+          ]
+        }, {
+          {sanitizeConfig: {
+          allowedAttrs: ['ref', 'src', 'url', 'data-oembed-url'],
+          allowedTags: ['iframe', 'oembed'],
+          addTags: ['iframe', 'oembed'],
+          addAttr: ['url', 'data-oembed-url']
+        }}
+       });
+      };
+    </script>
+  </head>
+  <body>
+    <div id='formio'></div>
+  </body>
+</html>
+```
