@@ -46,7 +46,7 @@ Default Sanitize Config, [Default TAGs ATTRIBUTEs whitelist & blacklist](https:/
               input: true
             },
             {
-              "html": "<figure class=\"media\"><oembed url=\"https://www.youtube.com/watch?v=zEvzW_sSXk0\"></oembed></figure>",
+              "html": "<figure class=\"media\"><div data-oembed-url=\"https://www.youtube.com/watch?v=GORDdHGlb-M\"><div style=\"position: relative; padding-bottom: 100%; height: 0; padding-bottom: 56.2493%;\"><iframe src=\"https://www.youtube.com/embed/GORDdHGlb-M\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0;\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen=\"\"></iframe></div></div></figure>",
               "label": "Content",
               "refreshOnChange": false,
               "key": "content",
