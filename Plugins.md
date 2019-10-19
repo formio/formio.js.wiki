@@ -32,3 +32,7 @@ import MyPlugin from './MyPlugin';
 import Formio from 'formiojs';
 Formio.use(MyPlugin);
 ```
+
+Existing Plugins
+-----------------------
+ - Semantic UI Template: https://github.com/formio/semantic
