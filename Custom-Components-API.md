@@ -198,6 +198,16 @@ export default {
   components: {
     checkmatrix: CheckMatrix,
     buttonselect: ButtonSelect
+  },
+  templates: {
+    bootstrap: {
+      checkmatrix: `<div>..TEMPLATE FOR CHECKMATRIX...</div>`,
+      buttonselect: `<div>....TEMPLATE FOR BUTTONSELECT...</div>`
+    },
+    bootstrap3: {
+      checkmatrix: `<div>..TEMPLATE FOR CHECKMATRIX...</div>`,
+      buttonselect: `<div>....TEMPLATE FOR BUTTONSELECT...</div>`
+    }
   }
 };
 ```
