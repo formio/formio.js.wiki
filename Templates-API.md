@@ -44,6 +44,9 @@ import { Templates } from 'react-formio';
 Templates.framework = 'semantic';
 ```
 
+## Plugin registration
+Templates can also be registered through the Plugin system, where an external template is provided to the renderer. For an example of how this is done, please see https://github.com/formio/semantic
+
 ## Overriding templates
 
 In addition to setting the global CSS Framework, you can also override specific templates within that framework. This allows you to change the html output of the component even as the component continues to function the same. In order to do this, simply set the template on the ```Templates``` object and the renderer will start using it.
