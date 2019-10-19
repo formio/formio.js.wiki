@@ -4,6 +4,7 @@
 #### [Form Templating](https://github.com/formio/formio.js/wiki/Form-Templating)
 #### [Form Utilities](https://github.com/formio/formio.js/wiki/Form-Utilities)
 #### [Plugins](https://github.com/formio/formio.js/wiki/Plugins)
+  * [Fetch Plugin API](https://github.com/formio/formio.js/wiki/Fetch-Plugin-API)
 #### [Form JSON Specification](https://github.com/formio/formio.js/wiki/Form-JSON-Schema)
   * [Form Components](https://github.com/formio/formio.js/wiki/Components-JSON-Schema)
     * [Address](https://github.com/formio/formio.js/wiki/Address-Component)
