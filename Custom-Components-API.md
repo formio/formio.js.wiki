@@ -177,3 +177,33 @@ export default class CheckMatrix extends Base {
   }
 }
 ```
+
+### Registering a component
+Components can be registered into the renderer using the ```registerComponent``` method as follows.
+
+```js
+import CheckMatrix from './CheckMatrix';
+import { Formio } from 'formiojs';
+Formio.registerComponent('checkmatrix', CheckMatrix);
+```
+
+### Registering with a Plugin
+Components can also be registered through the Plugin system. This is done as follows.
+
+***MyPlugin.js***
+```js
+import CheckMatrix from './CheckMatrix';
+import ButtonSelect from './ButtonSelect';
+export default {
+  components: {
+    checkmatrix: CheckMatrix,
+    buttonselect: ButtonSelect
+  }
+};
+```
+
+```js
+import MyPlugin from './MyPlugin';
+import { Formio } from 'formiojs';
+Formio.use(MyPlugin);
+```
