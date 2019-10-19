@@ -23,6 +23,16 @@ export default {
 }
 ```
 
+## Register a plugin
+To register the plugin into the renderer, you must use the ```use``` method, whereas you will pass the Plugin class into this method.
+
+**Example**
+```js
+import MyPlugin from './MyPlugin';
+import Formio from 'formiojs';
+Formio.use(MyPlugin);
+```
+
 ## Fetch Plugin API
 
 Formio.js can register plugins that can hook into request calls in several ways.
