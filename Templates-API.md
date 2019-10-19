@@ -114,7 +114,8 @@ const form = new Form(document.getElementById('formio'), 'https://examples.form.
   renderMode: 'foo'
 });
 ```
-## Custom Components
+
+## Custom Component Templates
 You can create custom components using the same lifecycle methods. 
 
 An example can be found at [https://github.com/formio/react-app-starterkit/blob/master/src/components/CheckMatrix.js](https://github.com/formio/react-app-starterkit/blob/master/src/components/CheckMatrix.js)
