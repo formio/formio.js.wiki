@@ -6,7 +6,7 @@ The Form.io Renderer allows for a number of modules, which allows for external l
  - Providers: Allows for custom storage providers for file components (coming soon).
  - Fetch: Provides a way to intercept all API requests made into the Form.io renderer.
 
-## Creating a plugin
+## Creating a module
 New modules can be created by including an external Library within your application that has exports the following structure.
 
 ```js
@@ -26,8 +26,8 @@ export default {
 }
 ```
 
-## Register a plugin
-To register the plugin into the renderer, you must use the ```use``` method, whereas you will pass the Plugin class into this method.
+## Register a module
+To register the module into the renderer, you must use the ```use``` method, whereas you will pass the Module definition into this method.
 
 **Example**
 ```js
