@@ -3,6 +3,7 @@ The Form.io Renderer allows for a number of plugins, which allows for external l
  - Templates: Allows for you to introduce new templates and CSS frameworks (such as Bootstrap, Semantic, etc)
  - Components: Allows for Custom Components to be introduced into the renderer.
  - Framework: Allows for the CSS framework to be forced when loaded.
+ - Providers: Allows for custom storage providers for file components (coming soon).
  - Fetch: Provides a way to intercept all API requests made into the Form.io renderer.
 
 ## Creating a plugin
@@ -10,7 +11,7 @@ New plugins can be created by including an external Library within your applicat
 
 ```js
 export default {
-  framework: 'semantic',
+  framework: 'semantic', // Sets the default template to a specific framework.
   components: {
     /* List of custom components */
   },
@@ -19,7 +20,9 @@ export default {
       /* List of templates found @ https://github.com/formio/formio.js/blob/master/src/templates/bootstrap/index.js */
     }
   },
-  fetch: CustomFetchPluginClass
+  fetch: {
+    fetchname: CustomFetchPluginClass
+  }
 }
 ```
 
@@ -36,3 +39,4 @@ Formio.use(MyPlugin);
 Existing Plugins
 -----------------------
  - Semantic UI Template: https://github.com/formio/semantic
+ - Bulma Template: https://github.com/formio/bulma
