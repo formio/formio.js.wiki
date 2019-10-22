@@ -2,7 +2,7 @@
 #### [JavaScript API](https://github.com/formio/formio.js/wiki/JavaScript-API)
 #### [Form Renderer](https://github.com/formio/formio.js/wiki/Form-Renderer)
 #### [Form Utilities](https://github.com/formio/formio.js/wiki/Form-Utilities)
-#### [Plugins](https://github.com/formio/formio.js/wiki/Plugins)
+#### [Modules](https://github.com/formio/formio.js/wiki/Modules)
   * [Templates](https://github.com/formio/formio.js/wiki/Templates-API)
   * [Custom Components](https://github.com/formio/formio.js/wiki/Custom-Components-API)
   * [Fetch Plugin API](https://github.com/formio/formio.js/wiki/Fetch-Plugin-API)
