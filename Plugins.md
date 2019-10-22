@@ -32,7 +32,7 @@ To register the plugin into the renderer, you must use the ```use``` method, whe
 **Example**
 ```js
 import MyPlugin from './MyPlugin';
-import Formio from 'formiojs';
+import { Formio } from 'formiojs';
 Formio.use(MyPlugin);
 ```
 
