@@ -7,22 +7,22 @@ The Form.io Renderer allows for a number of modules, which allows for external l
  - Fetch: Provides a way to intercept all API requests made into the Form.io renderer.
 
 ## Available Modules
-###[Bootstrap 3](https://getbootstrap.com/docs/3.3/) (Automatically included in 4.x but removed for 5.x)
+### [Bootstrap 3](https://getbootstrap.com/docs/3.3/) (Automatically included in 4.x but removed for 5.x)
  - [https://github.com/formio/bootstrap3](https://github.com/formio/bootstrap3)
  - [@formio/bootstrap3](https://www.npmjs.com/package/@formio/bootstrap3)
-###[Semantic UI](https://semantic-ui.com/) (Automatically included in 4.x but removed for 5.x)
+### [Semantic UI](https://semantic-ui.com/) (Automatically included in 4.x but removed for 5.x)
  - [https://github.com/formio/semantic](https://github.com/formio/semantic)
  - [@formio/semantic](https://www.npmjs.com/package/@formio/semantic)
-###[Bulma](https://bulma.io/)
+### [Bulma](https://bulma.io/)
  - [https://github.com/formio/bulma](https://github.com/formio/bulma)
  - [@formio/bulma](https://www.npmjs.com/package/@formio/bulma)
-###[Gov.uk Design System](https://design-system.service.gov.uk/)
+### [Gov.uk Design System](https://design-system.service.gov.uk/)
  - [https://github.com/DigitalPatterns/formio-gds-template](https://github.com/DigitalPatterns/formio-gds-template)
  - [@digitalpatterns/formio-gds-template](https://www.npmjs.com/package/@digitalpatterns/formio-gds-template)
-###[United States Web Design System](https://designsystem.digital.gov/) **Enterprise plans only**
-###Contrib components
+### [United States Web Design System](https://designsystem.digital.gov/) **Enterprise plans only**
+### Contrib components
  - Coming soon
-###Premium components **Enterprise plans only**
+### Premium components **Enterprise plans only**
 If you have developed an additional module and would like it listed here, please contact support@form.io and let us know.
 
 ## Creating a module
