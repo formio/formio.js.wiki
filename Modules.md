@@ -25,6 +25,7 @@ The Form.io Renderer allows for a number of modules, which allows for external l
  - Coming soon
 ### Premium components 
  - **Enterprise plans only**
+
 If you have developed an additional module and would like it listed here, please contact support@form.io and let us know.
 
 ## Creating a module
