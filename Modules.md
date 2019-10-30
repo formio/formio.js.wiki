@@ -1,4 +1,5 @@
 # Modules
+Modules were introduced in formio.js v4.5.0. You need a version later than that to utilize modules.
 The Form.io Renderer allows for a number of modules, which allows for external libraries the ability to alter the behavior of this library. The following modules can be provided.
  - Templates: Allows for you to introduce new templates and CSS frameworks (such as Bootstrap, Semantic, etc)
  - Components: Allows for Custom Components to be introduced into the renderer.
