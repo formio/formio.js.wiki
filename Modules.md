@@ -52,6 +52,37 @@ export default {
 ## Module plugins
 A module consists of a bunch of plugins that are provided to the module via the "name" of the plugin. The following plugins are available for modules.
 
+### framework
+This sets the default "style" framework.
+
+***Example***
+```
+{
+  framework: 'semantic'
+}
+```
+
+### components
+Provides a way to override existing components, or introduce new components to the renderer/builder.
+
+### templates
+Introduces new templates to the renderer for use with custom components or for overriding existing templates.
+
+### fetch
+Allows a custom "fetch" plugin to be utilized for this renderer. All API requests will then be sent through this fetch plugin instead of the default Formio.fetch interface (which is the standard Web fetch interface).
+
+### providers
+Allows the introduction of different providers as follows.
+
+#### storage
+Storage providers allow file upload interfaces. Such as Azure Blob, Dropbox, etc.
+
+#### auth
+Authentication providers such as Okta, OAuth, SAML, etc.
+
+#### address
+Address providers such as Google Maps, Open Street Maps, etc.
+
 
 ## Register a module
 To register the module into the renderer, you must use the ```use``` method, whereas you will pass the Module definition into this method.
