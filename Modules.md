@@ -49,6 +49,10 @@ export default {
 }
 ```
 
+## Module plugins
+A module consists of a bunch of plugins that are provided to the module via the "name" of the plugin. The following plugins are available for modules.
+
+
 ## Register a module
 To register the module into the renderer, you must use the ```use``` method, whereas you will pass the Module definition into this method.
 
