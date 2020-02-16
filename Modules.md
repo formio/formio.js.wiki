@@ -83,6 +83,23 @@ Authentication providers such as Okta, OAuth, SAML, etc.
 #### address
 Address providers such as Google Maps, Open Street Maps, etc.
 
+### displays
+Introduces new or overrides existing Display interfaces, such as Wizard, Form, or PDF
+
+### rules
+Introduces new or overrides existing validation rules.
+
+### options
+Allows the overriding of Form and Builder options. Must be in the following format.
+
+```
+{
+  options: {
+    form: {}, /* Provides the default options for Formio.createForm */
+    builder: {} /* Provides the default options for Formio.builder */
+  }
+}
+```
 
 ## Register a module
 To register the module into the renderer, you must use the ```use``` method, whereas you will pass the Module definition into this method.
