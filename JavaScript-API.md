@@ -6,9 +6,14 @@ the desired output. The Formio instance can also access higher level operations,
 you start with.
 
 ```javascript
-var formio = new Formio(<endpoint>);
+var formio = new Formio(<endpoint>, [options]);
 ```
 Where ***endpoint*** is any valid API endpoint within Form.io. These URL's can provide a number of different methods depending on the granularity of the endpoint. This allows you to use the same interface but have access to different methods depending on how granular the endpoint url is. 
+
+The ***options*** (optional) is used to configure certain behaviors of the JavaScript API. The following options are available.
+
+|-----|-----|
+| name | Description | Type | Default |
 
 ## Project Context
 The project context is the top-most level of the Form.io API's. This context provides project level information for anything within your project. To declare the Formio object at this context, you simply need to provide the URL for your project like so.
