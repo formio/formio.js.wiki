@@ -25,8 +25,13 @@ var formio = new Formio('https://myproject.form.io');
 
 ### Project APIs
 
-#### `formio.loadProject()`
+#### `formio.loadProject(query, [options])`
 This will load the current project in context
+
+##### Parameters
+| Property | Description | Type | Default | Example |
+|----------|-------------|--------|---------|-------|
+| query | A query object to pass to the Formio.request method. "query.params" are URL query parameters to add to the API query URL. | object | {} | {params: {sort: '-created'}} |
 
 **Example**
 ```js
