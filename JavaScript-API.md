@@ -32,6 +32,7 @@ This will load the current project in context
 | Property | Description | Type | Default | Example |
 |----------|-------------|--------|---------|-------|
 | query | A query object to pass to the Formio.request method. "query.params" are URL query parameters to add to the API query URL. | object | {} | {params: {sort: '-created'}} |
+| options | Options to pass along to the Formio.request method. | object | {} | {ignoreCache: true} |
 
 **Example**
 ```js
