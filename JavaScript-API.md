@@ -235,6 +235,12 @@ formio.getDownloadUrl().then(function(url) {
 
 ## Static Methods
 
+### `Formio.request(url, [method], [data], [header], [opts])`
+A proxy for the "fetch" library used to execute API requests to any backend server.
+
+| Property | Description | Type | Default | Example |
+|----------|-------------|--------|---------|-------|
+
 ### `Formio.setBaseUrl(<url>)`
 Sets the base URL to tell this library which root API you are talking with.
 
