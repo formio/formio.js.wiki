@@ -15,6 +15,7 @@ The ***options*** (optional) is used to configure certain behaviors of the JavaS
 | Property | Description | Type | Default | Example |
 |----------|-------------|--------|---------|-------|
 | base | Allows you to override the base api url. | string | | https://api.form.io |
+| project | Allows you to override the project api url. | string || https://humanresources.form.io |
 
 
 ## Project Context
