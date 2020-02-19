@@ -12,8 +12,10 @@ Where ***endpoint*** is any valid API endpoint within Form.io. These URL's can p
 
 The ***options*** (optional) is used to configure certain behaviors of the JavaScript API. The following options are available.
 
-|-----|-----|
-| name | Description | Type | Default |
+| Property | Description | Type | Default | Example |
+|----------|-------------|--------|---------|-------|
+| base | Allows you to override the base api url. | string | | https://api.form.io |
+
 
 ## Project Context
 The project context is the top-most level of the Form.io API's. This context provides project level information for anything within your project. To declare the Formio object at this context, you simply need to provide the URL for your project like so.
