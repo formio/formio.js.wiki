@@ -2,7 +2,7 @@
 Here is how to use this library within your application
 
 ```js
-import Formio from 'formiojs';
+import { Formio } from 'formiojs';
 import FormioUtils from 'formiojs/utils';
 
 let formio = new Formio('https://examples.form.io/example');
