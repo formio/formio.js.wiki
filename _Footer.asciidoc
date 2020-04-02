@@ -1,1 +1,1 @@
-Display Users submitted data into a table inside admin dashbaord
+Display Users submitted data into a table inside the admin dashboard?
