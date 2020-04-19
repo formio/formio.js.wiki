@@ -8,6 +8,8 @@ The Form.io Renderer allows for a number of extensions, which allows for externa
  - Fetch: Provides a way to intercept all API requests made into the Form.io renderer.
 
 ## Available Modules
+### [Contrib Components](https://github.com/formio/contrib)
+ - Also shows how to create your own custom components library.
 ### [Bootstrap 3](https://getbootstrap.com/docs/3.3/) (Automatically included in 4.x but external for 5.x)
  - [https://github.com/formio/bootstrap3](https://github.com/formio/bootstrap3)
  - [@formio/bootstrap3](https://www.npmjs.com/package/@formio/bootstrap3)
