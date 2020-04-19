@@ -1,23 +1,44 @@
-The Form.io renderer allows for the creation of Custom components. These can be created by extending the base components within Form.io and then registering them within the core renderer. This can be done as follows.
+The Form.io renderer allows for the creation of Custom components. These can be created by extending the base components within Form.io and then registering them within the core renderer. 
+
+For a complete example on how to create your own library of Custom Components, please refer to the [Contrib Components](https://github.com/formio/contrib) repository.
+
+A custom component looks like the following.
 
 ### Creating Custom Component
 ```js
-import Base from 'formiojs/components/_classes/component/Component';
-import editForm from 'formiojs/components/table/Table.form'
+/**
+ * This file shows how to create a custom component.
+ *
+ * Get the base component class by referencing Formio.Components.components map.
+ */
+import { Components } from 'formiojs';
+const FieldComponent = (Components as any).components.field;
+import editForm from './CheckMatrix.form';
 
-export default class CheckMatrix extends Base {
+/**
+ * Here we will derive from the base component which all Form.io form components derive from.
+ *
+ * @param component
+ * @param options
+ * @param data
+ * @constructor
+ */
+export default class CheckMatrix extends (FieldComponent as any) {
+  public checks: Array<Array<any>>;
   constructor(component, options, data) {
     super(component, options, data);
-    this.foo = 'bar';
+    this.checks = [];
   }
 
   static schema() {
-    return Base.schema({
+    return FieldComponent.schema({
       type: 'checkmatrix',
       numRows: 3,
       numCols: 3
     });
   }
+
+  public static editForm = editForm;
 
   static builderInfo = {
     title: 'Check Matrix',
@@ -28,58 +49,35 @@ export default class CheckMatrix extends Base {
     schema: CheckMatrix.schema()
   }
 
-  static editForm = editForm
-
-  /**
-   * Render returns an html string of the fully rendered component.
-   *
-   * @param children - If this class is extendended, the sub string is passed as children.
-   * @returns {string}
-   */
-  render(children) {
-    // To make this dynamic, we could call this.renderTemplate('templatename', {}).
-
+  get tableClass() {
     let tableClass = 'table ';
     ['striped', 'bordered', 'hover', 'condensed'].forEach((prop) => {
       if (this.component[prop]) {
         tableClass += `table-${prop} `;
       }
     });
+    return tableClass;
+  }
 
-    let content = '';
-
-    for (let i = 0; i < this.component.numRows; i++) {
-      let row = '<tr>';
-      for (let j = 0; j < this.component.numCols; j++) {
-        let cell = '<td>';
-
-        cell += this.renderTemplate('input', {
-          input: {
-            type: 'input',
-            ref: `${this.component.key}-${i}`,
-            attr: {
-              id: `${this.component.key}-${i}-${j}`,
-              class: 'form-control',
-              type: 'checkbox',
-            }
-          }
-        });
-
-        cell += '</td>';
-        row += cell;
+  renderCell(row, col) {
+    return this.renderTemplate('input', {
+      input: {
+        type: 'input',
+        ref: `${this.component.key}-${row}`,
+        attr: {
+          id: `${this.component.key}-${row}-${col}`,
+          class: 'form-control',
+          type: 'checkbox',
+        }
       }
-      row += '</tr>';
-      content += row;
-    }
+    });
+  }
 
-    // Calling super.render will wrap it html as a component.
-    return super.render(`
-<table class=${tableClass}>
-  <tbody>
-     ${content}
-  </tbody>
-</table>
-    `);
+  public render(children) {
+    return super.render(this.renderTemplate('checkmatrix', {
+      tableClass: this.tableClass,
+      renderCell: this.renderCell.bind(this)
+    }));
   }
 
   /**
@@ -159,6 +157,22 @@ export default class CheckMatrix extends Base {
 }
 ```
 
+This refers to a new template called "checkmatrix" which must be defined within the Module templates. A template looks like the following.
+
+```html
+<table class="{{ ctx.tableClass }}">
+    <tbody>
+        {% for (let i = 0; i < ctx.component.numRows; i++) { %}
+            <tr>
+                {% for (let j = 0; j < ctx.component.numCols; j++) { %}
+                    <td>{{ ctx.renderCell(i, j) }}</td>
+                {% } %}
+            </tr>
+        {% } %}
+    </tbody>
+</table>
+```
+
 ### Custom Edit Forms
 The **Edit Form** is the form that you see when you drag-and-drop a component onto the Form, and the modal shows up with a form where you can configure the form. This edit form can be fully customized by providing a Form.io JSON form within the return of the ```editForm``` method as follows.
 
@@ -178,19 +192,28 @@ export default class CheckMatrix extends Base {
 }
 ```
 
-### Registering a component
-Components can be registered into the renderer using the ```registerComponent``` method as follows.
+### Including components through Modules.
+Components can be registered into the renderer the Form.io module system.  A module that defines a Custom Component looks like the following.
 
 ```js
-import CheckMatrix from './CheckMatrix';
-import { Formio } from 'formiojs';
-Formio.registerComponent('checkmatrix', CheckMatrix);
+{
+  components: {
+    checkmatrix: CheckMatrix
+  },
+  templates: {
+    bootstrap: {
+      checkmatrix: {
+        form: /*** Template Function created using Lodash Templates (EJS compiled template) **/function() { return ''; }
+      }
+    }
+  }
+}
 ```
 
-### Registering with a Plugin
-Components can also be registered through the Plugin system. This is done as follows.
+### Registering with a Module
+Components can also be registered through the Module system. This is done as follows.
 
-***MyPlugin.js***
+***MyModule.js***
 ```js
 import CheckMatrix from './CheckMatrix';
 import ButtonSelect from './ButtonSelect';
@@ -213,7 +236,9 @@ export default {
 ```
 
 ```js
-import MyPlugin from './MyPlugin';
+import MyModule from './MyModule';
 import { Formio } from 'formiojs';
-Formio.use(MyPlugin);
+Formio.use(MyModule);
 ```
+
+For a complete example, go to the [Contrib Components](https://github.com/formio/contrib) repository.
