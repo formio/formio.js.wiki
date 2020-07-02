@@ -244,7 +244,7 @@ The following events are available.
 | submissionDeleted | Triggered after ```deleteSubmission```| The deleted submission object |
 | requestButton | Triggered after clicking the button with POST to URL action | The object with button component schema and full button component object |
 | requestUrl | Triggered after ```requestButton``` when the request is sent to the URL | The object with information about request URL and headers |
-| requestDone | Triggered after ```requestURL``` when the request is completed successfully | - |
+| requestDone | Triggered after ```requestUrl``` when the request is completed successfully | - |
 | customEvent | Triggered after clicking the button with custom event | The object with button schema, form components values, event information and type of custom event |
 | saveDraft | Triggered after the draft is saved | The object with draft submission data |
 | restoreDraft | Triggered after the draft is restored | The draft submission object |
