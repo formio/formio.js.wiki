@@ -226,6 +226,8 @@ The following events are available.
 | render | Triggered after the form is done rendering. | The form is rendered and ready to go. |
 | prevPage | Triggered in the wizard when a previous page is navigated | The page information. |
 | nextPage | Triggered in the wizard when the next page is navigated | The page information |
+| wizardNavigationClicked | Triggered after clicking on wizard breadcrumb button and before the new page is set | The object with new page data. |
+| wizardPageSelected | Triggered after clicking the wizard breadcrumb button when the new page is set | The object with new page data and page number |
 
 ## Hooks
 Hooks allow you to alter the behavior of the form and block the execution of certain functionalities in favor of providing your own logic. A good example of this is to provide a ```beforeSubmit``` hook where you can block the submission and alter the the submission or even perform your own validations. Each hook is provided using the options of the renderer like so.
