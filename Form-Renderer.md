@@ -219,15 +219,37 @@ The following events are available.
 
 | Event | Description | Value |
 |-------|-------------|-------|
-| submit | The form was just submitted. If ```src``` is provided, then this will contain the saved submission, if ```form``` is provided, then this will just be the JSON submission object. | The value of the submission |
-| error | An error event that occured. | An array of errors triggered in the form. |
+| submit | The form was just submitted. If ```src``` is provided, then this will contain the saved submission, if ```form``` is provided, then this will just be the submission object. | The value of the submission |
 | submitDone | Only triggered if it was a saved submission. | The value of the submission saved. |
-| change | Triggered for every change that is made within the form. | The component and value of what was changed. |
+| submitButton | Triggered for every click on the button with submit action | The object with schema of button component, full button component object and information about button state |
+| submitError | Triggered every time when it is not possible to submit the form (e.g. after clicking submit button if the form has invalid fields ) | The error message |
 | render | Triggered after the form is done rendering. | The form is rendered and ready to go. |
+| formLoad | Triggered on form loading before initialization | The object with form information |
+| initialized | Triggered when the form is just loaded and initialized | - |
+| resetForm |	Triggered when the form is being reset (e.g. after clicking the button with reset action) | - |
+| languageChanged | Triggered when the language is changed |	- |
+| error | An error event that occurred. | An array of errors triggered in the form. |
+| change | Triggered for every change that is made within the form. | The component and value of what was changed. |
+| componentError | Triggered if validation for a form component is failed | The object with information about the component where error appeared, component error message, array of all component errors and information about nature of component error |
+| componentChange | Triggered when a form component is changed | The object with schema of changed component, flags,  full changed component object and changed value |
+| focus | Triggered when a form component gets focus | The object with focused component data |
+| blur | Triggered when a form component loses focus | The object with blurred component data |
 | prevPage | Triggered in the wizard when a previous page is navigated | The page information. |
 | nextPage | Triggered in the wizard when the next page is navigated | The page information |
 | wizardNavigationClicked | Triggered after clicking on wizard breadcrumb button and before the new page is set | The object with new page data. |
 | wizardPageSelected | Triggered after clicking the wizard breadcrumb button when the new page is set | The object with new page data and page number |
+| checkValidity | Triggered after clicking on the button with 'Show Validations' option enabled and having any action except ```submit``` in its settings	| The object with form components values |
+| refreshData | Triggered when ```refreshData``` is used as an event for button after pushing the button | The object with  components values |
+| deleteSubmission | Triggered when ```deleteSubmission``` is used as an event for button after pushing the button | The object with deleted values |
+| submissionDeleted | Triggered after ```deleteSubmission```| The deleted submission object |
+| requestButton | Triggered after clicking the button with POST to URL action | The object with button component schema and full button component object |
+| requestUrl | Triggered after ```requestButton``` when the request is sent to the URL | The object with information about request URL and headers |
+| requestDone | Triggered after ```requestURL``` when the request is completed successfully | - |
+| customEvent | Triggered after clicking the button with custom event | The object with button schema, form components values, event information and type of custom event |
+| saveDraft | Triggered after the draft is saved | The object with draft submission data |
+| restoreDraft | Triggered after the draft is restored | The draft submission object |
+| editGridAddRow | Triggered for every click on 'Add another ' button in edit grid | The object with edit grid schema and information about added row |
+
 
 ## Hooks
 Hooks allow you to alter the behavior of the form and block the execution of certain functionalities in favor of providing your own logic. A good example of this is to provide a ```beforeSubmit``` hook where you can block the submission and alter the the submission or even perform your own validations. Each hook is provided using the options of the renderer like so.
