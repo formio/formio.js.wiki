@@ -222,6 +222,7 @@ The following events are available.
 | submit | The form was just submitted. If ```src``` is provided, then this will contain the saved submission, if ```form``` is provided, then this will just be the submission object. | The value of the submission |
 | submitDone | Only triggered if it was a saved submission. | The value of the submission saved. |
 | submitButton | Triggered for every click on the button with submit action | The object with schema of button component, full button component object and information about button state |
+| redraw | Triggered when the form has completed a redraw. | |
 | submitError | Triggered every time when it is not possible to submit the form (e.g. after clicking submit button if the form has invalid fields ) | The error message |
 | render | Triggered after the form is done rendering. | The form is rendered and ready to go. |
 | formLoad | Triggered on form loading before initialization | The object with form information |
