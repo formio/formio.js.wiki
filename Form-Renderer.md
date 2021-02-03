@@ -333,12 +333,9 @@ Formio.createForm(document.getElementById('formio'), 'https://examples.form.io/e
         complete: (errors) => {
           let submitErrors = null;
           if (errors) {
-            submitErrors = [];
-            errors.forEach((error) => {
-              submitErrors.push({
-                message: error.toString()
-              });
-            });
+            submitErrors = errors.map(error => ({
+              message: error.toString()
+            }));
           }
           next(submitErrors);
         }
