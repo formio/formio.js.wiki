@@ -80,9 +80,7 @@ Templates.current = {
 Or individually:
 
 ```javascript
-Templates.setTemplate('input', {
-  form: (ctx) => '<div>My custom template</div>'
-});
+Templates.current.input.form = (ctx) => `<div>My custom template</div>`;
 ```
 
 You can extend an existing template by first getting the current template function and then call that function in addition to your own. This allows you to provide wrappers around certain elements within the renderer. Here is an example of how to do this.
