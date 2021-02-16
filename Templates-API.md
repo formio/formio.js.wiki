@@ -49,16 +49,28 @@ Templates can also be registered through the Plugin system, where an external te
 
 ## Overriding templates
 
-In addition to setting the global CSS Framework, you can also override specific templates within that framework. This allows you to change the html output of the component even as the component continues to function the same. In order to do this, simply set the template on the ```Templates``` object and the renderer will start using it.
+In addition to setting the global CSS Framework, you can also override specific templates within that framework. All templates within the renderer are pre-compiled templates. This means that instead of using HTML for each template, you will provide a template function, which simply takes a context variable and returns a string that is the HTML you would like to render. An example of a template function looks like the following.
+
+```
+const myInput = function(ctx) {
+  return '<div class="' + ctx.component.type + '">' + ctx.value + '</div>';
+};
+```
+
+You can override a bunch of template functions by setting the current template with the templates you wish to override. This allows you to change the html output of the component even as the component continues to function the same. In order to do this, simply set the template on the ```Templates``` object and the renderer will start using it.
 
 You can do this one of two ways. First, by setting multiple templates:
 ```javascript
 Templates.current = {
   input: {
-    form: '<div>My custom template</div>'
+    form: function(ctx) {
+      return '<div>My custom template</div>';
+    }
   },
   html: {
-    form: '<div>My other custom template</div>'
+    form: function(ctx) {
+      return '<div>My other custom template</div>';
+    }
   }
 };
 ```
@@ -67,8 +79,23 @@ Or individually:
 
 ```javascript
 Templates.setTemplate('input', {
-  form: '<div>My custom template</div>'
+  form: function(ctx) {
+    return '<div>My custom template</div>';
+  }
 });
+```
+
+You can extend an existing template by first getting the current template function and then call that function in addition to your own. This allows you to provide wrappers around certain elements within the renderer. Here is an example of how to do this.
+
+```javascript
+var inputTemplate = Templates.current.input.form;
+Templates.current = {
+  input: {
+    form: function(ctx) {
+      return '<div class="input-wrapper">' + inputTemplate(ctx) + '</div>';
+    }
+  }
+};
 ```
 
 ### Specific templates
