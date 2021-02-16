@@ -51,7 +51,7 @@ Templates can also be registered through the Plugin system, where an external te
 
 In addition to setting the global CSS Framework, you can also override specific templates within that framework. All templates within the renderer are pre-compiled templates. This means that instead of using HTML for each template, you will provide a template function, which simply takes a context variable and returns a string that is the HTML you would like to render. An example of a template function looks like the following.
 
-```
+```javascript
 const myInput = function(ctx) {
   return '<div class="' + ctx.component.type + '">' + ctx.value + '</div>';
 };
