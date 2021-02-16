@@ -57,20 +57,22 @@ const myInput = function(ctx) {
 };
 ```
 
+Or if you are using ES6, it can be written easier as follows.
+
+```javascript
+const myInput = (ctx) => `<div class="${ctx.component.type}">${ctx.value}</div>`;
+```
+
 You can override a bunch of template functions by setting the current template with the templates you wish to override. This allows you to change the html output of the component even as the component continues to function the same. In order to do this, simply set the template on the ```Templates``` object and the renderer will start using it.
 
 You can do this one of two ways. First, by setting multiple templates:
 ```javascript
 Templates.current = {
   input: {
-    form: function(ctx) {
-      return '<div>My custom template</div>';
-    }
+    form: (ctx) => '<div>My custom template</div>'
   },
   html: {
-    form: function(ctx) {
-      return '<div>My other custom template</div>';
-    }
+    form: (ctx) => '<div>My other custom template</div>'
   }
 };
 ```
@@ -79,9 +81,7 @@ Or individually:
 
 ```javascript
 Templates.setTemplate('input', {
-  form: function(ctx) {
-    return '<div>My custom template</div>';
-  }
+  form: (ctx) => '<div>My custom template</div>'
 });
 ```
 
@@ -91,7 +91,18 @@ You can extend an existing template by first getting the current template functi
 var inputTemplate = Templates.current.input.form;
 Templates.current = {
   input: {
-    form: function(ctx) {
+    form: (ctx) => `<div class="input-wrapper">${inputTemplate(ctx)}</div>`
+  }
+};
+```
+
+**IMPORTANT NOTE**: These examples are in ES6. Depending on where you are making these changes, you may need to have them written in ES5 so that they will work with all browsers. Example.
+
+```javascript
+var inputTemplate = Templates.current.input.form;
+Templates.current = {
+  input: {
+    form: function (ctx) {
       return '<div class="input-wrapper">' + inputTemplate(ctx) + '</div>';
     }
   }
@@ -136,7 +147,7 @@ import { Form, Templates } from 'formiojs';
 
 Templates.current = {
   input: {
-    foo: '<div>bar</div>'
+    foo: (ctx) => '<div>bar</div>'
   }
 };
 
@@ -159,10 +170,10 @@ When rendering a template, you can use the ref attribute to set a reference stri
 import { Templates, Components, Component } from 'formiojs';
 
 Templates.addTemplate('mytemplate', {
-    form: `
+    form: (ctx) => `
 <div>
   <div ref="myref">
-    {{ ctx.foo }}
+    ${ctx.foo}
     <div ref="mychild">1</div>
     <div ref="mychild">2</div>
     <div ref="mychild">3</div>
