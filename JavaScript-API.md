@@ -1,1 +1,1 @@
-This documentation has been replaced with the documentation at [JavaScript SDK](https://help.form.io/developers/javascript-sdk)
+For documentation on the JavaScript API, please go to the new and updated docs at [JavaScript SDK Documentation](https://help.form.io/developers/javascript-sdk)
