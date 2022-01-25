@@ -17,7 +17,7 @@ You can then include The following major components within your application.
   - [Form Embedding](https://help.form.io/developers/rendering) - Allows you to embed a form within your application by including a single script tag as follows.
 
     ```html
-    <script src="https://unpkg.com/formiojs@latest/dist/formio.embed.min.js?src=https://examples.form.io/example"></script>
+    <script src="https://cdn.form.io/formiojs/formio.embed.min.js?src=https://examples.form.io/example"></script>
     ```
 
   - [Form Utilities](https://help.form.io/developers/javascript-utilities) - This is a Utility javascript library that offers some common utilities within your application.
