@@ -4,8 +4,8 @@ Formio.js uses i18n, a lightweight translation module, to allow users to pass in
 This example includes a simple HTML that has a Form.io style sheet, the Core library, a button group for toggling languages, and a div where `createForm` method will render the form. 
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/formiojs@latest/dist/formio.full.min.css">
-<script src="https://unpkg.com/formiojs@latest/dist/formio.full.min.js"></script>
+<link rel="stylesheet" href="https://cdn.form.io/formiojs/formio.full.min.css">
+<script src="https://cdn.form.io/formiojs/formio.full.min.js"></script>
 <div class="btn-group">
   <button type="button" class="btn btn-default" onclick="setLanguage('en')">English</button>
   <button type="button" class="btn btn-default" onclick="setLanguage('sp')">Español</button>
