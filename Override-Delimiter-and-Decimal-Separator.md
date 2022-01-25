@@ -4,8 +4,8 @@ Formio.js uses browser locale settings, to place the delimiter and decimal separ
 This example includes a simple HTML that has a Form.io style sheet, the Core library and a div where `createForm` method will render the form. 
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/formiojs@latest/dist/formio.full.min.css">
-<script src="https://unpkg.com/formiojs@latest/dist/formio.full.min.js"></script>
+<link rel="stylesheet" href="https://cdn.form.io/formiojs/formio.full.min.css">
+<script src="https://cdn.form.io/formiojs/formio.full.min.js"></script>
 <div id="formio"></div>
 ```
 During the `createForm` method, the first parameter determines where to render the form. This example targets the HTML `<div>` element with the `formio` Id. The second parameter accepts either a form path (URL String) or the form component directly. The third parameter handles form options such as `readOnly` or in this case, the languageOverride property. 
