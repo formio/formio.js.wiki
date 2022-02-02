@@ -62,12 +62,12 @@ Default Sanitize Config, [Default TAGs ATTRIBUTEs whitelist & blacklist](https:/
             }
           ]
         }, {
-          {sanitizeConfig: {
+          sanitizeConfig: {
           allowedAttrs: ['ref', 'src', 'url', 'data-oembed-url'],
           allowedTags: ['iframe', 'oembed'],
           addTags: ['iframe', 'oembed'],
           addAttr: ['url', 'data-oembed-url']
-        }}
+        }
        });
       };
     </script>
