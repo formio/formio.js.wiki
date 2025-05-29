@@ -1,4 +1,7 @@
-All forms rendered within the Form.io platform are done through the use of a JSON Schema. This schema is used to tell the renderer how to render the form, but also provides a way for the API to automatically be generated to support the form. This documentation provides detailed specification over the structure of the Form JSON Schema, in addition to all components that can be rendered within a Form.
+
+All forms rendered within the Form.io platform are done through the use of a JSON Schema. This schema is used to tell the renderer how to render the form, but also provides a way for the API to automatically be generated to support the form. This documentation provides a reference for the structure of the Form JSON Schema.
+
+For documentation on using the Form Builder to generate Form JSON, refer to the Form.io User Guide section ["Form Building"](https://help.form.io/userguide/form-building).
 
 ## Form JSON
 Every form defined within Form.io starts with the Form Definition. This describes the properties of the form itself, such as the display type of the form, the type of form, title, path, etc. For example, the following schema describes a form wizard called **Registration**.
@@ -42,4 +45,3 @@ The schema that determines who has access to certain actions within the Form.io 
 |----------|-------------|--------|
 | type | The type of permission the roles have been assigned. | ```create_own```, ```create_all```, ```read_own```, ```read_all```, ```edit_own```, ```edit_all```, ```delete_own```, ```delete_all``` |
 | roles | An array of Role IDs that are assigned to this role-permission type. | An array of Role ID's |
- 
