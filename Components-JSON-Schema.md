@@ -1,5 +1,7 @@
 Every component that can be rendered within a form also adheres to a JSON schema definition used to describe how that component behaves within the form. Every component that is rendered within a form shares a common schema that is used to represent the component as it is rendered within the form. Here are the common parameters that all components share.
 
+For the updated documentation on available component settings, refer to the Form.io User Guide Section "[Component Settings](https://help.form.io/userguide/form-building/form-components/component-settings)"
+
 ### Common Parameters
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
