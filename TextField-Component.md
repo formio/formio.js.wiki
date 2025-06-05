@@ -1,4 +1,6 @@
 ## JSON Schema
+For updated documentation on the TextField component, review the Form.io [User Guide](https://help.form.io/userguide/form-building/form-components/form-components#text-field).
+
 The JSON Schema definition for this component is defined as follows.
 
 ```javascript
