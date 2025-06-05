@@ -1,5 +1,35 @@
+
+For updated documentation on the Select component, refer to the Form.io [User Guide](https://help.form.io/userguide/form-building/form-components/form-components#select).
+
 ## JSON Schema
 The JSON Schema definition for this component is defined as follows.
+
+```json
+{
+  "label": "Select",
+  "widget": "choicesjs",
+  "tableView": true,
+  "data": {
+    "values": [
+      {
+        "label": "A",
+        "value": "a"
+      },
+      {
+        "label": "B",
+        "value": "b"
+      },
+      {
+        "label": "C",
+        "value": "c"
+      }
+    ]
+  },
+  "key": "select1",
+  "type": "select",
+  "input": true
+}
+```
 
 ### Core Properties
 This component uses the core properties defined within the [Common Parameters](https://github.com/formio/formio.js/wiki/Components-JSON-Schema#common-parameters) section.
