@@ -1,7 +1,22 @@
+
+For the updated documentation on the Button component, refer to the Form.io [User Guide](https://help.form.io/userguide/form-building/form-components/form-components#button).
+
 ## JSON Schema
 The JSON Schema definition for this component is defined as follows.
 
-For the updated JSON Schema for this component, refer to the appropriate section in the [Form.io User Guide](https://help.form.io/userguide/form-building/form-components/form-components#tab-json-8).
+```json
+{
+  "label": "Submit",
+  "block": true,
+  "leftIcon": "fa fa-send",
+  "disableOnInvalid": true,
+  "tableView": false,
+  "key": "submit",
+  "type": "button",
+  "input": true,
+  "saveOnEnter": false
+}
+```
 
 ### Core Properties
 This component uses the core properties defined within the [Common Parameters](https://github.com/formio/formio.js/wiki/Components-JSON-Schema#common-parameters) section.
