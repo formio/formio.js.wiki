@@ -1,5 +1,32 @@
+For updated documentation on the Day component, refer to the Form.io [User Guide ](https://help.form.io/userguide/form-building/form-components/advanced-components#day).
+
 ## JSON Schema
 The JSON Schema definition for this component is defined as follows.
+
+```JSON
+{
+  "label": "Day",
+  "hideInputLabels": false,
+  "inputsLabelPosition": "top",
+  "useLocaleSettings": false,
+  "tableView": false,
+  "fields": {
+    "day": {
+      "hide": false
+    },
+    "month": {
+      "hide": false
+    },
+    "year": {
+      "hide": false
+    }
+  },
+  "key": "day",
+  "type": "day",
+  "input": true,
+  "defaultValue": "00/00/0000"
+}
+```
 
 ### Core Properties
 This component uses the core properties defined within the [Common Parameters](https://github.com/formio/formio.js/wiki/Components-JSON-Schema#common-parameters) section.
