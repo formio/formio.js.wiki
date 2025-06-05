@@ -1,5 +1,38 @@
+
+For the updated documentation on the component, refer to the Form.io [User Guide](https://help.form.io/userguide/form-building/form-components/form-components#radio).
+
 ## JSON Schema
 The JSON Schema definition for this component is defined as follows.
+
+```json
+{
+  "label": "Radio",
+  "optionsLabelPosition": "right",
+  "customClass": "pl-3",
+  "inline": false,
+  "tableView": false,
+  "values": [
+    {
+      "label": "A",
+      "value": "a",
+      "shortcut": ""
+    },
+    {
+      "label": "B",
+      "value": "b",
+      "shortcut": ""
+    },
+    {
+      "label": "C",
+      "value": "c",
+      "shortcut": ""
+    }
+  ],
+  "key": "radio",
+  "type": "radio",
+  "input": true
+}
+```
 
 ### Core Properties
 This component uses the core properties defined within the [Common Parameters](https://github.com/formio/formio.js/wiki/Components-JSON-Schema#common-parameters) section.
