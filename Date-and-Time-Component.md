@@ -1,3 +1,44 @@
+For updated documentation on the Date & Time component, refer to the Form.io [User Guide](https://help.form.io/userguide/form-building/form-components/advanced-components#date-and-time).
+
+## JSON Schema
+
+The JSON schema for the Date & Time Component is define as follows:
+
+```json
+{
+  "label": "Date / Time",
+  "customClass": "pl-3 pr-3",
+  "tableView": false,
+  "datePicker": {
+    "disableWeekends": false,
+    "disableWeekdays": false
+  },
+  "enableMinDateInput": false,
+  "enableMaxDateInput": false,
+  "key": "dateTime",
+  "type": "datetime",
+  "input": true,
+  "widget": {
+    "type": "calendar",
+    "displayInTimezone": "viewer",
+    "locale": "en",
+    "useLocaleSettings": false,
+    "allowInput": true,
+    "mode": "single",
+    "enableTime": true,
+    "noCalendar": false,
+    "format": "yyyy-MM-dd hh:mm a",
+    "hourIncrement": 1,
+    "minuteIncrement": 1,
+    "time_24hr": false,
+    "minDate": null,
+    "disableWeekends": false,
+    "disableWeekdays": false,
+    "maxDate": null
+  }
+}
+```
+
 ## Timezones
 
 ### Storage on server
@@ -19,10 +60,7 @@ In general, both portal.form.io and beta.form.io have same logic on server: they
         * portal.form.io doesn't send this query parameter, so on portal.form.io in case of 'viewer' option it will export it as it is saved on server (in UTC)
    * `submission`, `location`, `utc` - works same as when just viewing the submission
 
-## JSON Schema
-The JSON Schema definition for this component is defined as follows.
-
-### Core Properties
+## Core Properties
 This component uses the core properties defined within the [Common Parameters](https://github.com/formio/formio.js/wiki/Components-JSON-Schema#common-parameters) section.
 
 ### Specific Properties
@@ -37,7 +75,7 @@ This component uses the core properties defined within the [Common Parameters](h
 | datePicker | The date picker configurations. See below. | DatePicker Configuration (see below) | ```true``` | see below |
 | timePicker | The time picker configurations. See below. | TimePicker Configuration (see below) | ```true``` | see below |
 
-### DatePicker Configuration
+## DatePicker Configuration
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
@@ -50,7 +88,7 @@ This component uses the core properties defined within the [Common Parameters](h
 | minDate | The minimum date that can be set within the date picker. | Any DateTime | ```false``` | ```null``` |
 | maxDate | The maximum date that can be set within the date picker. | Any DateTime | ```false``` | ```null``` |
 
-### TimePicker Configuration
+## TimePicker Configuration
 
 | Property | Description | Value | Required | Default |
 |----------|-------------|-------|----------|---------|
