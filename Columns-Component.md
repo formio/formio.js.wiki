@@ -1,5 +1,8 @@
+
+For the updated documentation on the Columns component, refer to the Form.io [User Guide](https://help.form.io/userguide/form-building/form-components/layout-components#columns).
+
 ## JSON Schema
-The JSON Schema definition for this component is defined as follows.
+The JSON Schema definition for this component is defined below.
 
 ### Core Properties
 This component uses the core properties defined within the [Common Parameters](https://github.com/formio/formio.js/wiki/Components-JSON-Schema#common-parameters) section.
